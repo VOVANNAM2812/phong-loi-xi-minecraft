@@ -1,0 +1,72 @@
+[
+  {
+    "id": "V01",
+    "source_filename": "Tìm phong lôi xí trên TikTok _ Tìm kiếm TikTok (1).mp4",
+    "width": 768,
+    "height": 576,
+    "fps": 30.0,
+    "frames": 721,
+    "duration_seconds": 24.033333333333335,
+    "bytes": 6072939,
+    "sha256": "e759dc3f2e7abbf72ff16beadf063555f7b4b192774f6c691470b1205d25ec0c",
+    "container_bitrate_mbps_approx": 2.022,
+    "content_rotation_ccw_degrees": 0,
+    "audio_reviewed": false
+  },
+  {
+    "id": "V02",
+    "source_filename": "Tìm phong lôi xí 4k trên TikTok _ Tìm kiếm TikTok (1).mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60.0,
+    "frames": 2417,
+    "duration_seconds": 40.28333333333333,
+    "bytes": 90081807,
+    "sha256": "3ab5040ce6187a14fa3079e2f0a3a61f86e7a40c03e93a2ed3b2c6c4af25b040",
+    "container_bitrate_mbps_approx": 17.89,
+    "content_rotation_ccw_degrees": 90,
+    "audio_reviewed": false
+  },
+  {
+    "id": "V03",
+    "source_filename": "Tìm phong lôi xí 4k trên TikTok _ Tìm kiếm TikTok.mp4",
+    "width": 576,
+    "height": 1022,
+    "fps": 30.0,
+    "frames": 1391,
+    "duration_seconds": 46.36666666666667,
+    "bytes": 4217281,
+    "sha256": "3824a477bda60ab8ee40070e6c7061092b51ccd75402e6e63dfdd26b727f227d",
+    "container_bitrate_mbps_approx": 0.728,
+    "content_rotation_ccw_degrees": 0,
+    "audio_reviewed": false
+  },
+  {
+    "id": "V04",
+    "source_filename": "Tìm phong lôi xí trên TikTok _ Tìm kiếm TikTok.mp4",
+    "width": 768,
+    "height": 576,
+    "fps": 30.0,
+    "frames": 707,
+    "duration_seconds": 23.566666666666666,
+    "bytes": 4412231,
+    "sha256": "65c0b6111efd9bbf3f891fbc969a407afd23d4a6ba98f8edc4eb3ecf497d3d4f",
+    "container_bitrate_mbps_approx": 1.498,
+    "content_rotation_ccw_degrees": 0,
+    "audio_reviewed": false
+  },
+  {
+    "id": "V05",
+    "source_filename": "TikTok - Make Your Day.mp4",
+    "width": 576,
+    "height": 1024,
+    "fps": 30.0,
+    "frames": 567,
+    "duration_seconds": 18.9,
+    "bytes": 3962595,
+    "sha256": "d7d293773dcb35673b703478a3b3a9dee56d236b9dde0bd4739d62fa74385e73",
+    "container_bitrate_mbps_approx": 1.677,
+    "content_rotation_ccw_degrees": 0,
+    "audio_reviewed": false
+  }
+]

@@ -1,0 +1,397 @@
+[
+  {
+    "source": "V04",
+    "seconds": 0,
+    "slug": "front_hover",
+    "purpose": "Primary full wing silhouette and hovering pose",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 1,
+    "slug": "front_spread",
+    "purpose": "Open feather layering and proportion",
+    "groups": [
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 2,
+    "slug": "back_spread",
+    "purpose": "Back attachment, shoulder roots, outer feather tips",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 3,
+    "slug": "back_bank",
+    "purpose": "Rear wing shape while turning",
+    "groups": [
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 4,
+    "slug": "wing_detail",
+    "purpose": "Gold roots, cyan feathers and branching lightning",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 7,
+    "slug": "turn_pose",
+    "purpose": "Wing curvature in fast turn",
+    "groups": [
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 12,
+    "slug": "hover_pose",
+    "purpose": "Hover/cast body pose and open wings",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 14,
+    "slug": "forward_flight",
+    "purpose": "Forward-leaning flight posture",
+    "groups": [
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 15,
+    "slug": "side_bank",
+    "purpose": "Wing silhouette during a bank",
+    "groups": [
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 16,
+    "slug": "feather_close",
+    "purpose": "Feather geometry and rear arc placement",
+    "groups": [
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 18,
+    "slug": "lightning_trail",
+    "purpose": "Trailing branches and high-speed movement",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 19,
+    "slug": "blink_ring",
+    "purpose": "Circular electrical wake; suggested blink reference",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 4.5,
+    "slug": "burst_00",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 4.75,
+    "slug": "burst_01",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 5.0,
+    "slug": "burst_02",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 5.25,
+    "slug": "burst_03",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 5.5,
+    "slug": "burst_04",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 5.75,
+    "slug": "burst_05",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 6.0,
+    "slug": "burst_06",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 6.25,
+    "slug": "burst_07",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V04",
+    "seconds": 6.5,
+    "slug": "burst_08",
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 6.0,
+    "slug": "hq_flight_00",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 6.5,
+    "slug": "hq_flight_01",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 7.0,
+    "slug": "wings_ring",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight",
+      "essential"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 7.5,
+    "slug": "hq_flight_03",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 8.0,
+    "slug": "cyan_speed",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight",
+      "essential"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 8.5,
+    "slug": "hq_flight_05",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 9.0,
+    "slug": "hq_flight_06",
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 37,
+    "slug": "wing_color_card",
+    "purpose": "Wing palette and full design, end-card-like shot not animation evidence",
+    "groups": [
+      "essential"
+    ]
+  },
+  {
+    "source": "V02",
+    "seconds": 39,
+    "slug": "wing_color_card_alt",
+    "purpose": "Alternative near-static wing color card",
+    "groups": [
+      "supplementary"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 1,
+    "slug": "cyan_wing_rear",
+    "purpose": "Cyan feather lighting",
+    "groups": [
+      "supplementary"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 3,
+    "slug": "wide_flight",
+    "purpose": "Wide flight scale",
+    "groups": [
+      "supplementary"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 6,
+    "slug": "cyan_feather",
+    "purpose": "Trailing feather rays",
+    "groups": [
+      "supplementary"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 9,
+    "slug": "back_lightning",
+    "purpose": "Rear cyan/gold lightning detail",
+    "groups": [
+      "essential"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 12,
+    "slug": "bank_flight",
+    "purpose": "Body and wing banking",
+    "groups": [
+      "essential"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 15,
+    "slug": "low_flight",
+    "purpose": "Low-altitude wing pose",
+    "groups": [
+      "supplementary"
+    ]
+  },
+  {
+    "source": "V01",
+    "seconds": 18,
+    "slug": "gold_ring",
+    "purpose": "Warm electric ring and rays",
+    "groups": [
+      "supplementary"
+    ]
+  },
+  {
+    "source": "V03",
+    "seconds": 12.5,
+    "slug": "body_flight_panel",
+    "purpose": "Additional flight body pose",
+    "groups": [
+      "supplementary"
+    ],
+    "crop": [
+      0,
+      359,
+      576,
+      695
+    ]
+  },
+  {
+    "source": "V03",
+    "seconds": 18.75,
+    "slug": "wide_flash_panel",
+    "purpose": "Wide electrical flash context",
+    "groups": [
+      "supplementary"
+    ],
+    "crop": [
+      0,
+      359,
+      576,
+      695
+    ]
+  },
+  {
+    "source": "V03",
+    "seconds": 31.25,
+    "slug": "long_trail_panel",
+    "purpose": "Distant warm beam trail context",
+    "groups": [
+      "supplementary"
+    ],
+    "crop": [
+      0,
+      359,
+      576,
+      695
+    ]
+  },
+  {
+    "source": "V05",
+    "seconds": 0,
+    "slug": "montage_palette",
+    "purpose": "Three-panel composition; static top/bottom, palette only",
+    "groups": [
+      "supplementary"
+    ]
+  }
+]

@@ -1,0 +1,681 @@
+[
+  {
+    "file": "frames/V04_00000ms_front_hover.jpg",
+    "source_id": "V04",
+    "requested_seconds": 0,
+    "decoded_frame_index": 0,
+    "decoded_seconds_by_fps": 0.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Primary full wing silhouette and hovering pose",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ],
+    "sha256": "b68e4512b88fec0544d0bedb31f5acda4d4f7e9cc7a140dfba4f2f207b41fe14"
+  },
+  {
+    "file": "frames/V04_01000ms_front_spread.jpg",
+    "source_id": "V04",
+    "requested_seconds": 1,
+    "decoded_frame_index": 30,
+    "decoded_seconds_by_fps": 1.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Open feather layering and proportion",
+    "groups": [
+      "wing-poses"
+    ],
+    "sha256": "3a9d88560589270ee045db8099025beccb54804e60107a0ba18b4f0c5bd1d0f7"
+  },
+  {
+    "file": "frames/V04_02000ms_back_spread.jpg",
+    "source_id": "V04",
+    "requested_seconds": 2,
+    "decoded_frame_index": 60,
+    "decoded_seconds_by_fps": 2.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Back attachment, shoulder roots, outer feather tips",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ],
+    "sha256": "c3843cc18d8a43880ec533b1c20c2fb040b6153b69f4f3e8bf99f32b44ac965a"
+  },
+  {
+    "file": "frames/V04_03000ms_back_bank.jpg",
+    "source_id": "V04",
+    "requested_seconds": 3,
+    "decoded_frame_index": 90,
+    "decoded_seconds_by_fps": 3.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Rear wing shape while turning",
+    "groups": [
+      "wing-poses"
+    ],
+    "sha256": "1f239bf817290f38430713ae18f009ffd58ad72bc6e671a816a1abfb9962bda2"
+  },
+  {
+    "file": "frames/V04_04000ms_wing_detail.jpg",
+    "source_id": "V04",
+    "requested_seconds": 4,
+    "decoded_frame_index": 120,
+    "decoded_seconds_by_fps": 4.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Gold roots, cyan feathers and branching lightning",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ],
+    "sha256": "c728c7bf059989dddfb9f0d6d5d7796384adf526d3b0ed24ef530fc6cb834653"
+  },
+  {
+    "file": "frames/V04_07000ms_turn_pose.jpg",
+    "source_id": "V04",
+    "requested_seconds": 7,
+    "decoded_frame_index": 210,
+    "decoded_seconds_by_fps": 7.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Wing curvature in fast turn",
+    "groups": [
+      "wing-poses"
+    ],
+    "sha256": "a56c3d275c48522ddd50c5015af76233bf783ab21584c6155ee6e6ca2c25b1a0"
+  },
+  {
+    "file": "frames/V04_12000ms_hover_pose.jpg",
+    "source_id": "V04",
+    "requested_seconds": 12,
+    "decoded_frame_index": 360,
+    "decoded_seconds_by_fps": 12.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Hover/cast body pose and open wings",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ],
+    "sha256": "cda4ec47a7b4f937f0c93a25694caab8d18a6e8c43ff7af9e8cd957cf136f8db"
+  },
+  {
+    "file": "frames/V04_14000ms_forward_flight.jpg",
+    "source_id": "V04",
+    "requested_seconds": 14,
+    "decoded_frame_index": 420,
+    "decoded_seconds_by_fps": 14.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Forward-leaning flight posture",
+    "groups": [
+      "wing-poses"
+    ],
+    "sha256": "929444afcbc7a93969b634736608d7590a3d0f99069c0b65fff1d6d2f1b35147"
+  },
+  {
+    "file": "frames/V04_15000ms_side_bank.jpg",
+    "source_id": "V04",
+    "requested_seconds": 15,
+    "decoded_frame_index": 450,
+    "decoded_seconds_by_fps": 15.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Wing silhouette during a bank",
+    "groups": [
+      "wing-poses"
+    ],
+    "sha256": "c7e5bf75e5a1d398f09b0301c83e663768f1515face1140028b63ac7d0493cdf"
+  },
+  {
+    "file": "frames/V04_16000ms_feather_close.jpg",
+    "source_id": "V04",
+    "requested_seconds": 16,
+    "decoded_frame_index": 480,
+    "decoded_seconds_by_fps": 16.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Feather geometry and rear arc placement",
+    "groups": [
+      "wing-poses"
+    ],
+    "sha256": "df227b43ba8674173a14145c29b3a17f7ba2e77cf55197c1f6850462192c9fcb"
+  },
+  {
+    "file": "frames/V04_18000ms_lightning_trail.jpg",
+    "source_id": "V04",
+    "requested_seconds": 18,
+    "decoded_frame_index": 540,
+    "decoded_seconds_by_fps": 18.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Trailing branches and high-speed movement",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ],
+    "sha256": "1eaf7016e78599ee0303aa8f2a168f104ae737eb13b70dea6524d0d4c38a5edd"
+  },
+  {
+    "file": "frames/V04_19000ms_blink_ring.jpg",
+    "source_id": "V04",
+    "requested_seconds": 19,
+    "decoded_frame_index": 570,
+    "decoded_seconds_by_fps": 19.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Circular electrical wake; suggested blink reference",
+    "groups": [
+      "essential",
+      "wing-poses"
+    ],
+    "sha256": "c5687521c0642947837df3833abe74917926af2cc0c65d2b99cb6dc0c8063de7"
+  },
+  {
+    "file": "frames/V04_04500ms_burst_00.jpg",
+    "source_id": "V04",
+    "requested_seconds": 4.5,
+    "decoded_frame_index": 135,
+    "decoded_seconds_by_fps": 4.5,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "d69a571148747732ac07105522a4b540ccd34ea7429c8d7a469acdf33d6ebbb7"
+  },
+  {
+    "file": "frames/V04_04750ms_burst_01.jpg",
+    "source_id": "V04",
+    "requested_seconds": 4.75,
+    "decoded_frame_index": 142,
+    "decoded_seconds_by_fps": 4.733333333333333,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "c827fa3223a8cfe3cbc0aff7d78fa32c8f6d9f10fc2a88e9b0472a1f20f65040"
+  },
+  {
+    "file": "frames/V04_05000ms_burst_02.jpg",
+    "source_id": "V04",
+    "requested_seconds": 5.0,
+    "decoded_frame_index": 150,
+    "decoded_seconds_by_fps": 5.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "98d51568a09ece4000d7fde740ffef3b9f9558544c71e22dc2f171096f11037d"
+  },
+  {
+    "file": "frames/V04_05250ms_burst_03.jpg",
+    "source_id": "V04",
+    "requested_seconds": 5.25,
+    "decoded_frame_index": 158,
+    "decoded_seconds_by_fps": 5.266666666666667,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "d1b6fe632581132da561bb3244d2d44b6222ba93954160a43a38523fae2b9419"
+  },
+  {
+    "file": "frames/V04_05500ms_burst_04.jpg",
+    "source_id": "V04",
+    "requested_seconds": 5.5,
+    "decoded_frame_index": 165,
+    "decoded_seconds_by_fps": 5.5,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "10ff4fc456bf44395c1702df3b5b0cf636a41423b971553c4b7e8f7124033d44"
+  },
+  {
+    "file": "frames/V04_05750ms_burst_05.jpg",
+    "source_id": "V04",
+    "requested_seconds": 5.75,
+    "decoded_frame_index": 172,
+    "decoded_seconds_by_fps": 5.733333333333333,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "1c35c77efb13ff864f457b127b0b3ce059123f2932e2e378d9a5759e3511ae39"
+  },
+  {
+    "file": "frames/V04_06000ms_burst_06.jpg",
+    "source_id": "V04",
+    "requested_seconds": 6.0,
+    "decoded_frame_index": 180,
+    "decoded_seconds_by_fps": 6.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "86a7545580da6ea5cc99d6bd5d4a40bbed980ddb981b96f553b0f47f3d557a79"
+  },
+  {
+    "file": "frames/V04_06250ms_burst_07.jpg",
+    "source_id": "V04",
+    "requested_seconds": 6.25,
+    "decoded_frame_index": 188,
+    "decoded_seconds_by_fps": 6.266666666666667,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "6b39001bd7ee20a3e0daf322fca79a453cdaa34e5d1a86eaeae0f751980ad264"
+  },
+  {
+    "file": "frames/V04_06500ms_burst_08.jpg",
+    "source_id": "V04",
+    "requested_seconds": 6.5,
+    "decoded_frame_index": 195,
+    "decoded_seconds_by_fps": 6.5,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Timed speed burst samples, not complete deployment animation",
+    "groups": [
+      "burst-sequence"
+    ],
+    "sha256": "0d0ff18bc11156778d457c44d9ccc0f91a6197d21d72e62d597d42f9d63dee7f"
+  },
+  {
+    "file": "frames/V02_06000ms_hq_flight_00.jpg",
+    "source_id": "V02",
+    "requested_seconds": 6.0,
+    "decoded_frame_index": 360,
+    "decoded_seconds_by_fps": 6.0,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ],
+    "sha256": "157c42a0b16e0cd9ee61eb3a93c81ccdc8f3b98ab25ddd1de9b599796cb5a199"
+  },
+  {
+    "file": "frames/V02_06500ms_hq_flight_01.jpg",
+    "source_id": "V02",
+    "requested_seconds": 6.5,
+    "decoded_frame_index": 390,
+    "decoded_seconds_by_fps": 6.5,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ],
+    "sha256": "8c0e38c3958aea06f2fa219131902b7c7ce229898cf5a82b5589a6fc32ec41ef"
+  },
+  {
+    "file": "frames/V02_07000ms_wings_ring.jpg",
+    "source_id": "V02",
+    "requested_seconds": 7.0,
+    "decoded_frame_index": 420,
+    "decoded_seconds_by_fps": 7.0,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight",
+      "essential"
+    ],
+    "sha256": "4d4d42779ecc4f7d19a5cda80fca0a1d9d7d3fe2ec7d69e438e4df39613a8fad"
+  },
+  {
+    "file": "frames/V02_07500ms_hq_flight_03.jpg",
+    "source_id": "V02",
+    "requested_seconds": 7.5,
+    "decoded_frame_index": 450,
+    "decoded_seconds_by_fps": 7.5,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ],
+    "sha256": "9709b4db9fd2c23dc5d9950574e5379f110da23f56211cf92ba8633163cc10b9"
+  },
+  {
+    "file": "frames/V02_08000ms_cyan_speed.jpg",
+    "source_id": "V02",
+    "requested_seconds": 8.0,
+    "decoded_frame_index": 480,
+    "decoded_seconds_by_fps": 8.0,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight",
+      "essential"
+    ],
+    "sha256": "65131428e7237cb0fce9881c606c42387e477c053c5d5db40db2da9d647b5b34"
+  },
+  {
+    "file": "frames/V02_08500ms_hq_flight_05.jpg",
+    "source_id": "V02",
+    "requested_seconds": 8.5,
+    "decoded_frame_index": 510,
+    "decoded_seconds_by_fps": 8.5,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ],
+    "sha256": "a55cd744c442c4e8376a6752e8f58e823543963f8396eef7627d5478df4b7890"
+  },
+  {
+    "file": "frames/V02_09000ms_hq_flight_06.jpg",
+    "source_id": "V02",
+    "requested_seconds": 9.0,
+    "decoded_frame_index": 540,
+    "decoded_seconds_by_fps": 9.0,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Highest raster wing flight/ring/trail samples, orientation corrected",
+    "groups": [
+      "high-quality-flight"
+    ],
+    "sha256": "fdba291728b5e3bd80e7a6cf7615a89c50c2bff898190e131d4d21fcebc0c312"
+  },
+  {
+    "file": "frames/V02_37000ms_wing_color_card.jpg",
+    "source_id": "V02",
+    "requested_seconds": 37,
+    "decoded_frame_index": 2220,
+    "decoded_seconds_by_fps": 37.0,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Wing palette and full design, end-card-like shot not animation evidence",
+    "groups": [
+      "essential"
+    ],
+    "sha256": "54cf40c302d603e8fdddbd758f32beabcf87ea2215a4ef5bfefe0d7c423f866b"
+  },
+  {
+    "file": "frames/V02_39000ms_wing_color_card_alt.jpg",
+    "source_id": "V02",
+    "requested_seconds": 39,
+    "decoded_frame_index": 2340,
+    "decoded_seconds_by_fps": 39.0,
+    "rotation_ccw_degrees": 90,
+    "crop_ltrb_after_rotation": null,
+    "width": 1920,
+    "height": 1080,
+    "purpose": "Alternative near-static wing color card",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "b708225ef994e1b22f33c2c8143c469ba2fd6ea343aeaeba4383f83e2f6ebc8f"
+  },
+  {
+    "file": "frames/V01_01000ms_cyan_wing_rear.jpg",
+    "source_id": "V01",
+    "requested_seconds": 1,
+    "decoded_frame_index": 30,
+    "decoded_seconds_by_fps": 1.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Cyan feather lighting",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "7e29c10927046f375a96b2b43b5a7efba717488854c57ee6ec1cfad1acb552c1"
+  },
+  {
+    "file": "frames/V01_03000ms_wide_flight.jpg",
+    "source_id": "V01",
+    "requested_seconds": 3,
+    "decoded_frame_index": 90,
+    "decoded_seconds_by_fps": 3.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Wide flight scale",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "3e9734ca485fb5596aac199cb2b5478ee50029ef5cf1b78bf36249063e841b6c"
+  },
+  {
+    "file": "frames/V01_06000ms_cyan_feather.jpg",
+    "source_id": "V01",
+    "requested_seconds": 6,
+    "decoded_frame_index": 180,
+    "decoded_seconds_by_fps": 6.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Trailing feather rays",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "404d50cbf8f3ee43d8277504aa96d03bc637ab66178e3c57a1c268027968bb96"
+  },
+  {
+    "file": "frames/V01_09000ms_back_lightning.jpg",
+    "source_id": "V01",
+    "requested_seconds": 9,
+    "decoded_frame_index": 270,
+    "decoded_seconds_by_fps": 9.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Rear cyan/gold lightning detail",
+    "groups": [
+      "essential"
+    ],
+    "sha256": "7a51bb72201d57fc0564f511b0f967314ddfdbad40b4401e27ade22b67782b2b"
+  },
+  {
+    "file": "frames/V01_12000ms_bank_flight.jpg",
+    "source_id": "V01",
+    "requested_seconds": 12,
+    "decoded_frame_index": 360,
+    "decoded_seconds_by_fps": 12.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Body and wing banking",
+    "groups": [
+      "essential"
+    ],
+    "sha256": "e212d93a028eb0938fc802f314fa2a14f82363b22a5977a7a38f87f334992692"
+  },
+  {
+    "file": "frames/V01_15000ms_low_flight.jpg",
+    "source_id": "V01",
+    "requested_seconds": 15,
+    "decoded_frame_index": 450,
+    "decoded_seconds_by_fps": 15.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Low-altitude wing pose",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "2a05ea8b002a666a4ae469bc875a8cef6001744cc3931a5b1c318524d6f79425"
+  },
+  {
+    "file": "frames/V01_18000ms_gold_ring.jpg",
+    "source_id": "V01",
+    "requested_seconds": 18,
+    "decoded_frame_index": 540,
+    "decoded_seconds_by_fps": 18.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 768,
+    "height": 576,
+    "purpose": "Warm electric ring and rays",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "1036d4e4b0e96fd000a54841616d344f87c82f3bd1e783e3071d26c8d0a851fb"
+  },
+  {
+    "file": "frames/V03_12500ms_body_flight_panel.jpg",
+    "source_id": "V03",
+    "requested_seconds": 12.5,
+    "decoded_frame_index": 375,
+    "decoded_seconds_by_fps": 12.5,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": [
+      0,
+      359,
+      576,
+      695
+    ],
+    "width": 576,
+    "height": 336,
+    "purpose": "Additional flight body pose",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "7598445d867341e0c668ba3531f5573c2ddbc12d3197c13ce1fb8ed43af8b4b6"
+  },
+  {
+    "file": "frames/V03_18750ms_wide_flash_panel.jpg",
+    "source_id": "V03",
+    "requested_seconds": 18.75,
+    "decoded_frame_index": 562,
+    "decoded_seconds_by_fps": 18.733333333333334,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": [
+      0,
+      359,
+      576,
+      695
+    ],
+    "width": 576,
+    "height": 336,
+    "purpose": "Wide electrical flash context",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "e0a7e6d75fe581ea23f3c06638fb760328c5290bef9a91c14691f30f48d0caf8"
+  },
+  {
+    "file": "frames/V03_31250ms_long_trail_panel.jpg",
+    "source_id": "V03",
+    "requested_seconds": 31.25,
+    "decoded_frame_index": 938,
+    "decoded_seconds_by_fps": 31.266666666666666,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": [
+      0,
+      359,
+      576,
+      695
+    ],
+    "width": 576,
+    "height": 336,
+    "purpose": "Distant warm beam trail context",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "0a2fee24173d1b69be6b6a3c6a1ff0e38a2d26b2af58286314fc987c4835957e"
+  },
+  {
+    "file": "frames/V05_00000ms_montage_palette.jpg",
+    "source_id": "V05",
+    "requested_seconds": 0,
+    "decoded_frame_index": 0,
+    "decoded_seconds_by_fps": 0.0,
+    "rotation_ccw_degrees": 0,
+    "crop_ltrb_after_rotation": null,
+    "width": 576,
+    "height": 1024,
+    "purpose": "Three-panel composition; static top/bottom, palette only",
+    "groups": [
+      "supplementary"
+    ],
+    "sha256": "bdd5be87d5707602972cf3a3d76500d0860a9d14ce892c216609a543509b039f"
+  }
+]
