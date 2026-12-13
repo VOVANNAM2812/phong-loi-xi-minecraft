@@ -9,6 +9,7 @@
   "plx.fly": "Bay",
   "plx.hold": "Lơ lửng",
   "plx.fast": "Lao",
+  "plx.zoom": "Lùi camera và góc rộng %s%%",
   "plx.shake": "Rung camera %s%%",
   "plx.sound.deploy": "Cánh xòe",
   "plx.sound.retract": "Cánh khép",
@@ -27,5 +28,5 @@
   "key.phongloixi.shot": "Phóng sét",
   "key.phongloixi.charge": "Thiên lôi (giữ)",
   "key.phongloixi.dig": "Chế độ phá núi",
-  "key.phongloixi.options": "Chỉnh rung camera"
+  "key.phongloixi.options": "Chỉnh camera"
 }

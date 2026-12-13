@@ -10,19 +10,34 @@ class MechanicsTest {
     @Test void arenaRegression(){ vn.phongloixi.core.DestructionQueueTest.main(new String[0]); }
     @Test void cooldownAndPersistence() {
         var v=Reserve.FULL.spend(BLINK,false);
-        assertEquals(82,v.energy());
+        assertEquals(2382,v.energy());
         assertEquals(v,Reserve.restore(v.save()));
-        for (int i=0;i<40;i++){
+        for (int i=0;i<4;i++){
             assertNull(v.spend(BLINK,true));
-            v=v.tick(i%3==0);
+            v=v.tick(false);
         }
-        assertEquals(96,v.energy());
-        assertEquals(78,v.spend(BLINK,false).energy());
-        assertEquals(new Reserve(0,40,0,120),Reserve.restore(List.of(-1,450,-2,900)));
+        assertEquals(2364,v.spend(BLINK,false).energy());
+        assertEquals(new Reserve(0,4,0,120),Reserve.restore(List.of(-1,450,-2,900)));
+    }
+    @Test void migrateAndRecharge() {
+        assertEquals(Reserve.FULL,Reserve.restore(List.of(100,0,0,0)));
+        var half=Reserve.restore(List.of(50,26,4,9));
+        assertEquals(new Reserve(1200,4,4,9),half);
+        for(int i=0;i<600;i++) half=half.tick(true);
+        assertEquals(Reserve.FULL,half.tick(true));
+        var low=new Reserve(81,0,0,0);
+        assertEquals(low,Reserve.restore(low.save()));
+    }
+    @Test void drillingCostsFourTimesBoost(){
+        var v=Reserve.FULL;
+        for(int i=0;i<600;i++) v=v.spend(BOOST,false).spend(DIG,false);
+        assertEquals(0,v.energy());
+        assertNull(new Reserve(2,0,0,0).spend(DIG,false));
+        assertEquals(v,v.spend(DIG,true));
     }
     @Test void finitePower() {
         var v=Reserve.FULL;
-        for(int i=0;i<100;i++) v=v.spend(BOOST,false);
+        for(int i=0;i<2400;i++) v=v.spend(BOOST,false);
         assertNull(v.spend(BOOST,false));
         assertNull(v.spend(CHARGE,false));
         assertNotNull(v.spend(CHARGE,true));

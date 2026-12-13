@@ -1,6 +1,30 @@
 # Kiểm thử ngày 13/12/2026
 
-## Đối chiếu PR #1
+## 0.2.0 · dịch chuyển, camera và năng lượng
+
+[Video 10,15 giây](evidence/blink/demo.mp4) · [Vòng điện](evidence/blink/front.png) · [Khi rời tâm](evidence/blink/side.png) · [Trích log client](evidence/blink/client.txt) · [JUnit, GameTest và remap](evidence/blink/tests.txt)
+
+Chạy `.\gradlew.bat -Pqa -Pfilm runClient` exit 0, tạo world thử mới, chuyển Survival, dùng Ấn và gửi điều khiển qua mạng tích hợp. RTX 2050, 960×540, Minecraft 1.21.1, Sodium 0.6.13, Iris 1.8.8, Complementary Reimagined r5.10.1 Medium, DH 2.4.5-b đặt 64 chunk. 203 ảnh ghép tại 20 ảnh/giây, không âm thanh. Có khung trùng và nhảy tick khi dựng địa hình, không dùng để đo FPS. Iris còn báo cảnh báo uniform endFlash.
+
+| Góc nhìn | Thao tác và tick client | Khoảng cách đến mắt (block) | Góc dọc |
+|---|---|---:|---:|
+| Thứ ba | Bình thường 45 | 4,00 | 70° |
+| Thứ ba | Dịch chuyển 51 | 6,60 | 88° |
+| Thứ ba | Hết xung 67 | 4,00 | 70° |
+| Thứ ba | Boost 162 | 5,82 | 82,60° |
+| Thứ ba | Sau boost 180 | 4,00 | 70° |
+| Thứ nhất | Dịch chuyển 195 | 0,00 | 88° |
+| Thứ nhất | Boost 220 | 0,00 | 82,60° |
+| Thứ nhất | Sau boost 240 | 0,00 | 70° |
+
+- Lần đầu đi từ Z 0,5 đến 20,5, thanh giảm 2.400 → 2.382. Tuổi vòng từ 1 ở tick 48 đến 59 ở tick 106, biến mất tại 107. Ở tick 129 thấy ba sự kiện đồng thời, tuổi 11, 7 và 1. Vòng đứng tại chỗ khi người chơi bay lệch. Tại góc nhìn thẳng từ sau, vòng che một phần nhân vật. Hiệu ứng được dựng mới theo ảnh tham chiếu.
+- Khi boost qua đá, pose có lúc cập nhật theo cụm. Không suy phí mỗi tick từ việc trừ hai mẫu client. Kiểm thử logic độc lập xác nhận 2.400 tick boost hoặc 600 tick nếu có phụ phí mỗi tick, thanh cũ 50/100 thành 1.200/2.400, blink hồi đúng 4 tick. Thời lượng 120 và 30 giây tính tại 20 TPS, chưa quay liên tục đủ hai phút.
+- `.\gradlew.bat -Pqa test runServer` đạt 10 unit và 2 GameTest, bao gồm lưu NBT, gói pose_v3, chặn xung trong hồi chiêu, đào đá, không tính phụ phí khi hết ngân sách hay chỉ có hố sét. `.\gradlew.bat clean build` đạt 10 unit và remapJar. `python tools/check_kit.py` đạt 52/52.
+- Chưa thử hai client, thao tác thanh trượt bằng tay, mọi địa hình chắn camera hoặc mở world thật bằng JAR qua launcher. Những phép đo cũ phía dưới thuộc 0.1.0.
+
+---
+
+## 0.1.0 · đối chiếu PR #1
 
 git fetch origin, git ls-remote origin refs/pull/1/head, git diff --stat origin/main...c25034a và review 7 file. main = 8e416e2, head PR = c25034a9a82e932025b15ce0eb2bfd7a0cd48470. Hai commit 21a82d6 và c25034a cung cấp review, script kiểm kit và queue Java tách biệt. Các bản ghi của Arena phản ánh trạng thái cũ. Không lấy kết luận build từ PR.
 

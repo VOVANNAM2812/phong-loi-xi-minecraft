@@ -32,6 +32,16 @@ public final class Showcase implements ClientModInitializer {
             bench=new Bench();
             net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.START.register(ctx->bench.frame());
         }
+        if(blinkTest) net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.START.register(ctx->{
+            if(tick<40 || tick>242 || lastView==tick) return;
+            var c=MinecraftClient.getInstance();
+            if(c.player==null) return;
+            lastView=tick;
+            var camera=ctx.camera();
+            double dist=camera.getPos().distanceTo(c.player.getCameraPosVec(camera.getLastTickDelta()));
+            double fov=2*Math.toDegrees(Math.atan(1.0/ctx.projectionMatrix().m11()));
+            System.out.printf(Locale.ROOT,"PLX CAMERA tick=%d view=%s distance=%.2f fov=%.2f%n",tick,c.options.getPerspective(),dist,fov);
+        });
         ClientTickEvents.END_CLIENT_TICK.register(this::step);
     }
     private void step(MinecraftClient c) {
@@ -47,6 +57,7 @@ public final class Showcase implements ClientModInitializer {
         if (!started || c.player==null || c.world==null || c.getServer()==null || c.currentScreen!=null) return;
         if (!c.getServer().getSaveProperties().getLevelName().equals(world)) throw new IllegalStateException("unexpected world");
         tick++;
+        if (blinkTest) {blinkSequence(c);return;}
         if (tick>230 && film) {sequence(c,tick-230);return;}
         if (tick>230 && bench!=null) {bench.tick(c);return;}
         if (tick>=5) { c.player.setYaw(tick>=155?180:0); c.player.setPitch(0); }
@@ -140,5 +151,46 @@ public final class Showcase implements ClientModInitializer {
         }
         if(t<=434) capture(c);
         if(t==466) c.scheduleStop();
+    }
+
+    private int lastView;
+    private final boolean blinkTest=new File("plx-blink").isFile();
+    private void blinkSequence(MinecraftClient c) {
+        var server=c.getServer();
+        c.options.setPerspective(tick>=186?Perspective.FIRST_PERSON:Perspective.THIRD_PERSON_BACK);
+        c.player.setYaw(tick>=186?180:0);
+        c.player.setPitch(0);
+        if (tick==3) server.execute(()->{
+            var p=server.getPlayerManager().getPlayerList().getFirst();
+            var w=p.getServerWorld();
+            p.teleport(w,.5,-48,.5,0,0);
+            w.setTimeOfDay(12400);
+            p.changeGameMode(GameMode.SURVIVAL);
+            p.setStackInHand(net.minecraft.util.Hand.MAIN_HAND,new net.minecraft.item.ItemStack(Storm.SEAL));
+            Storm.SEAL.use(w,p,net.minecraft.util.Hand.MAIN_HAND);
+        });
+        if (tick==25) server.execute(()->{
+            var w=server.getOverworld();
+            for(int x=-6;x<=6;x++) for(int y=-60;y<=-41;y++) for(int z=96;z<=107;z++)
+                if(w.isChunkLoaded(x>>4,z>>4)) w.setBlockState(new BlockPos(x,y,z),Blocks.STONE.getDefaultState(),2);
+        });
+        int bits=switch(tick) {
+            case 12 -> Controls.OPEN;
+            case 46,118,122,128,191 -> Controls.BLINK;
+            case 65,66 -> Controls.RIGHT|Controls.BACK;
+            case 67,68 -> Controls.RIGHT;
+            case 69 -> Controls.UP;
+            case 142 -> Controls.DIG;
+            default -> (tick>=148 && tick<169)||(tick>=213 && tick<228)?Controls.BOOST:0;
+        };
+        ClientPlayNetworking.send(new Net.Intent(bits));
+        var a=Wings.states.get(c.player.getId());
+        if(tick>=43 && tick<=185 && a!=null) {
+            String ages=Effects.events.stream().filter(e->e.fx().type()==Net.Flash.RIFT)
+                .map(e->Integer.toString(Wings.clock-e.born())).collect(java.util.stream.Collectors.joining(","));
+            System.out.println("PLX BLINK tick="+tick+" age=["+ages+"] z="+a.pose.at().z+" energy="+a.pose.energy());
+        }
+        if (tick>=40 && tick<=242) capture(c);
+        if (tick==265) c.scheduleStop();
     }
 }

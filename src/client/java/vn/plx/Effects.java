@@ -9,7 +9,7 @@ import static vn.plx.Net.Flash.*;
 
 final class Effects {
     static final Deque<Effect> events=new ArrayDeque<>();
-    record Effect(Net.Flash fx,int born,int life){
+    record Effect(Net.Flash fx,int born,int life,BlinkRing ring){
         boolean dead(){return Wings.clock-born>=life;}
     }
     static void add(Net.Flash fx){
@@ -19,8 +19,8 @@ final class Effects {
         }
         if (events.size()>=Tuning.bursts) events.removeFirst();
         events.add(new Effect(fx,Wings.clock,switch(fx.type()){
-            case WARN->30; case RIFT,THUNDER->12;case IMPACT->8;default->4;
-        }));
+            case WARN->30; case RIFT->BlinkRing.LIFE;case THUNDER->12;case IMPACT->8;default->4;
+        },fx.type()==RIFT?new BlinkRing(fx):null));
     }
     static void render(WorldRenderContext c){
         MatrixStack m=c.matrixStack();
@@ -47,21 +47,20 @@ final class Effects {
         }
         for(var event:events){
             var f=event.fx(); Vec3d p=f.start();
+            if (event.ring()!=null) {
+                event.ring().draw(m,v,eye,Wings.clock-event.born()+c.tickCounter().getTickDelta(false));
+                continue;
+            }
             if (eye.squaredDistanceTo(p)>Tuning.range*Tuning.range) continue;
             float t=(Wings.clock-event.born()+c.tickCounter().getTickDelta(false))/event.life();
             int alpha=(int)(225*Math.max(0,1-t));
             switch(f.type()){
                 case ARC -> arc(m,v,p,f.end(),12,f.seed(),.062f,alpha,false);
-                case RIFT -> {
-                    ring(m,v,p,.4+1.35*t,alpha,true,f.seed());
-                    ring(m,v,f.end(),.5+1.75*t,alpha,true,f.seed()+1);
-                    arc(m,v,p,f.end(),40,f.seed(),.065f,alpha,false);
-                }
-                case WARN -> ring(m,v,p.add(0,.17,0),9,90+(int)(t*145),false,f.seed());
+                case WARN -> ring(m,v,p.add(0,.17,0),9,90+(int)(t*145),f.seed());
                 default -> {
                     boolean storm=f.type()==THUNDER;
                     int branches=storm?Tuning.branches*2:3;
-                    ring(m,v,p.add(0,.15,0),(storm?11:3)*Math.sqrt(Math.max(0,t)),alpha,false,f.seed());
+                    ring(m,v,p.add(0,.15,0),(storm?11:3)*Math.sqrt(Math.max(0,t)),alpha,f.seed());
                     for(int i=0;i<branches;i++){
                         double a=i*6.283/branches;
                         Vec3d target=p.add(Math.sin(a)*(storm?5:1),0,Math.cos(a)*(storm?5:1));
@@ -70,14 +69,22 @@ final class Effects {
                 }
             }
         }
+        // Switching layers may finish the lightning buffer. Submit all plasma together.
+        for(int pass=0;pass<2;pass++) {
+            VertexConsumer plasma=null;
+            for(var e:events) if(e.ring()!=null) {
+                if(plasma==null) plasma=c.consumers().getBuffer(pass==0?BlinkRing.PLASMA:BlinkRing.GLOW);
+                e.ring().drawPlasma(m,plasma,eye,Wings.clock-e.born()+c.tickCounter().getTickDelta(false),pass==1);
+            }
+        }
         m.pop();
     }
-    static void ring(MatrixStack m,VertexConsumer v,Vec3d p,double radius,int alpha,boolean vertical,int seed){
+    static void ring(MatrixStack m,VertexConsumer v,Vec3d p,double radius,int alpha,int seed){
         Vec3d prev=p.add(radius,0,0);
         for(int i=1;i<=40;i++){
             double t=i*Math.PI/20,r=radius*(1+.055*Math.sin(7*t));
             double a=Math.cos(t)*r,b=Math.sin(t)*r;
-            Vec3d next=p.add(a,vertical?b:0,vertical?0:b);
+            Vec3d next=p.add(a,0,b);
             arc(m,v,prev,next,2,seed+i,.048f,alpha,false);
             prev=next;
         }

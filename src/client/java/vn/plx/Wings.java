@@ -63,6 +63,7 @@ public final class Wings implements ClientModInitializer {
             if (a.from==null) a.from=a.to=pose.body();
             var p=ctx.player();
             if (pose.player()==p.getId()) {
+                if (pose.has(Net.BLINKED)) FlightCamera.pulse();
                 if (pose.has(Net.ACTIVE)) p.setAttached(Storm.TARGET,pose.at());
                 else p.removeAttached(Storm.TARGET);
             }
@@ -93,17 +94,19 @@ public final class Wings implements ClientModInitializer {
             var a=states.get(c.player.getId());
             if (a==null || !a.pose.has(Net.ACTIVE)) return;
             var v=a.pose;
-            int x=10,y=g.getScaledWindowHeight()-31;
-            g.fill(x-3,y-4,x+107,y+20,0xb5091723);
+            int x=10,y=g.getScaledWindowHeight()-43;
+            g.fill(x-3,y-4,x+107,y+31,0xb5091723);
+            String meter=v.energy()+" / "+Reserve.MAX;
+            g.drawTextWithShadow(c.textRenderer,meter,x+100-c.textRenderer.getWidth(meter),y+19,0xff8fefff);
             g.fill(x,y+11,x+100,y+14,0xff284859);
-            g.fill(x,y+11,x+v.energy(),y+14,0xff52f6fa);
+            g.fill(x,y+11,x+Math.clamp((v.energy()*100+Reserve.MAX-1)/Reserve.MAX,0,100),y+14,0xff52f6fa);
             g.fill(x,y+15,x+v.charge()*100/30,y+17,0xffffcb61);
             g.drawTextWithShadow(c.textRenderer,Text.translatable(v.has(Net.STILL)?"plx.hold":
                 v.has(Net.FAST)?"plx.fast":"plx.fly"),x,y,0xffdfffff);
             if (v.has(Net.DRILL)) g.drawTextWithShadow(c.textRenderer,Text.translatable("plx.dig"),x+55,y,0xffffb440);
         });
     }
-    void reset(){states.clear();Effects.events.clear();last=0;impulse=0;}
+    void reset(){FlightCamera.reset();states.clear();Effects.events.clear();last=0;impulse=0;}
     private void tick(MinecraftClient c){
         if (c.player==null || c.world==null || c.isPaused()) return;
         clock++;impulse*=.76f;
@@ -114,6 +117,8 @@ public final class Wings implements ClientModInitializer {
             if (a.age>60 && c.player.getId()==e.getKey()) c.player.removeAttached(Storm.TARGET);
             return a.age>60 || (!a.pose.has(Net.ACTIVE) && a.open==0);
         });
+        var local=states.get(c.player.getId());
+        FlightCamera.tick(local!=null && local.pose.has(Net.FAST));
         Effects.events.removeIf(e->e.dead());
         if (!ClientPlayNetworking.canSend(Net.Intent.ID)) return;
         int bits=0;

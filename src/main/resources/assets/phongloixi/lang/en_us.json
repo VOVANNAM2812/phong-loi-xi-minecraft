@@ -9,6 +9,7 @@
   "plx.fly": "Flight",
   "plx.hold": "Hover",
   "plx.fast": "Boost",
+  "plx.zoom": "Pullback and wide FOV %s%%",
   "plx.shake": "Camera shake %s%%",
   "plx.sound.deploy": "Wings unfold",
   "plx.sound.retract": "Wings fold",
@@ -27,5 +28,5 @@
   "key.phongloixi.shot": "Fire bolt",
   "key.phongloixi.charge": "Thunderstorm (hold)",
   "key.phongloixi.dig": "Toggle tunnel mode",
-  "key.phongloixi.options": "Camera shake settings"
+  "key.phongloixi.options": "Camera settings"
 }

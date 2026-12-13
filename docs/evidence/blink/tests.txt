@@ -1,0 +1,27 @@
+.\gradlew.bat -Pqa test runServer
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > drillingCostsFourTimesBoost() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > migrateAndRecharge() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+PostureTest > tiltTracksSpeedAndAltitudeWithoutSnapping() PASSED
+PostureTest > turnDirectionAndWrap() PASSED
+[21:46:34] [Server thread/INFO] (Minecraft) All 2 required tests passed :)
+BUILD SUCCESSFUL in 25s
+
+.\gradlew.bat clean build
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > drillingCostsFourTimesBoost() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > migrateAndRecharge() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+PostureTest > tiltTracksSpeedAndAltitudeWithoutSnapping() PASSED
+PostureTest > turnDirectionAndWrap() PASSED
+> Task :remapJar
+BUILD SUCCESSFUL in 8s

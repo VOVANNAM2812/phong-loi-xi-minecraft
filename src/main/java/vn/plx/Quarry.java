@@ -20,6 +20,8 @@ final class Quarry {
     private final ArrayDeque<Sweep> blasts=new ArrayDeque<>();
     private final DestructionQueue pending=new DestructionQueue(LOCAL_CAP);
     private Sweep tunnel;
+    // The pending FIFO is drained before the next batch is scanned.
+    private boolean tunnelBatch;
     private static int totalQueued;
     private int dust;
     static final class Budget {
@@ -77,12 +79,22 @@ final class Quarry {
         return true;
     }
     int size(){return pending.size();}
+    void cancelTunnel(){
+        tunnel=null;
+        if (tunnelBatch) {
+            totalQueued-=pending.size();
+            pending.clear();
+            tunnelBatch=false;
+        }
+    }
     void clear(){
         totalQueued-=pending.size(); pending.clear(); blasts.clear(); tunnel=null;
     }
-    void run(ServerPlayerEntity p, Budget global) {
-        if (!Rules.terrain || !p.canModifyBlocks()){clear();return;}
-        if (!global.available() || (!busy() && blasts.isEmpty())) return;
+    /** True only for a successful tunnel edit, never a lightning crater. */
+    boolean run(ServerPlayerEntity p, Budget global) {
+        boolean excavated=false;
+        if (!Rules.terrain || !p.canModifyBlocks()){clear();return false;}
+        if (!global.available() || (!busy() && blasts.isEmpty())) return false;
         ServerWorld w=p.getServerWorld();
         long start=System.nanoTime(),limit=Math.min(global.nanos,Rules.micros*1000L);
         int scans=Math.min(4096,global.scans),edits=Math.min(Rules.edits,global.edits);
@@ -111,6 +123,7 @@ final class Quarry {
         while (scans>0 && edits>0 && System.nanoTime()-start<limit) {
             if (pending.size()>0) {
                 var work=pending.tick(access,1,1);
+                if (tunnelBatch && work.destroyed()>0) excavated=true;
                 totalQueued-=work.inspected();
                 scans-=work.inspected(); global.scans-=work.inspected();
                 edits-=work.mutationAttempts(); global.edits-=work.mutationAttempts();
@@ -118,6 +131,7 @@ final class Quarry {
             }
             Sweep job=tunnel!=null?tunnel:blasts.peek();
             if (job==null || totalQueued>=GLOBAL_CAP) break;
+            tunnelBatch=job==tunnel;
             for(int n=0;n<64 && scans>0 && !job.done() && totalQueued<GLOBAL_CAP;n++) {
                 scans--; global.scans--;
                 if (job.contains(job.x+.5,job.y+.5,job.z+.5)) {
@@ -133,6 +147,7 @@ final class Quarry {
         }
         global.nanos-=System.nanoTime()-start;
         if (dust>0 && p.age%6==0) Storm.sound(p,"debris",.4f);
+        return excavated;
     }
     private boolean valid(ServerWorld w,BlockPos pos) {
         return !w.isOutOfHeightLimit(pos) && w.getWorldBorder().contains(pos)

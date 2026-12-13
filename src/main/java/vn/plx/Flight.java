@@ -20,7 +20,7 @@ final class Flight {
     private final ArrayDeque<Bolt> bolts=new ArrayDeque<>();
     private record Bolt(Vec3d at,Vec3d step,int ttl) {}
     private Vec3d velocity=Vec3d.ZERO, aim;
-    private boolean open,hover,drill,fast;
+    private boolean open,hover,drill,fast,blinked;
     private int deploy,charge,cast,toggle,previous,warningDelay;
     private Reserve power;
     private Posture body;
@@ -37,12 +37,12 @@ final class Flight {
     }
     Net.Pose pose() {
         int flags=(open?Net.ACTIVE:0)|(hover?Net.STILL:0)|(fast?Net.FAST:0)
-            |(drill?Net.DRILL:0)|(cast>0 || charge>0?Net.CAST:0);
+            |(blinked?Net.BLINKED:0)|(drill?Net.DRILL:0)|(cast>0 || charge>0?Net.CAST:0);
         return new Net.Pose(p.getId(),flags,power.energy(),charge,p.getPos(),actual,body);
     }
     void stop() {
         boolean was=open;
-        open=hover=fast=drill=false; velocity=Vec3d.ZERO;
+        open=hover=fast=drill=blinked=false; velocity=Vec3d.ZERO;
         if (charge>0 && !p.isRemoved()) flash(CANCEL,aim,aim);
         charge=cast=deploy=0; bolts.clear();quarry.clear();
         p.removeAttached(Storm.TARGET);
@@ -58,6 +58,7 @@ final class Flight {
         previous=pose.flags();
     }
     void tick(int tick,Quarry.Budget budget) {
+        blinked=false;
         var old=power;
         int keys=input.sample(tick);
         if (toggle>0) toggle--;
@@ -75,7 +76,7 @@ final class Flight {
                 Storm.sound(p,"deploy",.8f);
             }
         }
-        power=power.tick(tick%3==0 && !fast && charge==0);
+        power=power.tick(!has(keys,BOOST) && !fast && charge==0);
         if (open) {
             if (has(keys,HOVER)) hover=!hover;
             if (has(keys,DIG) && Rules.terrain && p.canModifyBlocks()) drill=!drill;
@@ -100,11 +101,13 @@ final class Flight {
     void active(int keys,int tick,Quarry.Budget budget) {
         var w=p.getServerWorld();
         var look=p.getRotationVec(1);
-        if (has(keys,BLINK)) {
+        if (has(keys,BLINK) && power.blink()==0) {
             Vec3d target=blink(w,p.getBoundingBox(),p.getPos(),look);
             if (target.squaredDistanceTo(p.getPos())>=1 && pay(BLINK)) {
+                blinked=true;
                 flash(RIFT,p.getPos().add(0,1,0),target.add(0,1,0));
                 Storm.sound(p,"blink",.8f);
+                quarry.cancelTunnel();
                 p.requestTeleport(target.x,target.y,target.z);
                 velocity=Vec3d.ZERO; cast=6;
             }
@@ -140,12 +143,15 @@ final class Flight {
         if (velocity.lengthSquared()<.0001) velocity=Vec3d.ZERO;
         var box=p.getBoundingBox();
         boolean loaded=Quarry.loaded(w,box.stretch(velocity));
-        boolean bore=fast && drill && loaded && velocity.lengthSquared()>.01;
+        // Reserve the surcharge before scheduling edits. Commit it only if stone was removed.
+        Reserve digging=fast && drill && loaded && velocity.lengthSquared()>.01
+            ?power.spend(DIG,p.isCreative() && Rules.free):null;
+        boolean bore=digging!=null;
         if (bore) {
             Vec3d at=box.getCenter();
             quarry.bore(at,at.add(velocity));
-        }
-        quarry.run(p,budget);
+        } else quarry.cancelTunnel();
+        if (quarry.run(p,budget)) power=Objects.requireNonNull(digging);
         if (loaded && (!bore || !quarry.busy())) {
             Vec3d before=p.getPos();
             p.move(MovementType.SELF,velocity);

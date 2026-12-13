@@ -26,7 +26,7 @@ public class SurvivalTest implements FabricGameTest {
         p.setStackInHand(Hand.MAIN_HAND,new ItemStack(Storm.SEAL));
         Storm.SEAL.use(w,p,Hand.MAIN_HAND);
         ctx.assertTrue(p.getMainHandStack().isEmpty() && Flight.allowed(p),"seal failed");
-        var reserve=new Reserve(92,10,0,0);
+        var reserve=new Reserve(92,4,0,0);
         p.setAttached(Storm.POWER,reserve);
         var data=p.writeNbt(new NbtCompound());
         p.removeAttached(Storm.UNLOCK);
@@ -35,6 +35,9 @@ public class SurvivalTest implements FabricGameTest {
         ctx.assertTrue(Flight.allowed(p) && reserve.equals(p.getAttached(Storm.POWER)),"NBT restore");
         p.setPosition(ctx.getAbsolutePos(new BlockPos(1,14,1)).toCenterPos());
         p.setPitch(0);p.setYaw(0);
+        var waiting=new Flight(p);
+        waiting.active(Controls.BLINK,0,new Quarry.Budget(4096,192,2500000));
+        ctx.assertTrue(!waiting.pose().has(Net.BLINKED) && waiting.pose().energy()==92,"pulse during cooldown");
         var cow=ctx.spawnEntity(EntityType.COW,1,14,4);
         cow.setPosition(p.getPos().add(0,1,3));
         float before=cow.getHealth();
@@ -51,7 +54,7 @@ public class SurvivalTest implements FabricGameTest {
         ctx.assertTrue(other.getHealth()<other.getMaxHealth() && flight.pose().energy()==42,"storm failed");
         var packet=new net.minecraft.network.RegistryByteBuf(io.netty.buffer.Unpooled.buffer(),w.getRegistryManager());
         try {
-            var pose=new Net.Pose(p.getId(),Net.ACTIVE|Net.FAST,42,0,p.getPos(),
+            var pose=new Net.Pose(p.getId(),Net.ACTIVE|Net.FAST|Net.BLINKED,2400,0,p.getPos(),
                 new Vec3d(0,0,2.5),new Posture(179,85,-19));
             Net.Pose.CODEC.encode(packet,pose);
             ctx.assertTrue(pose.equals(Net.Pose.CODEC.decode(packet)) && !packet.isReadable(),"observer pose codec");

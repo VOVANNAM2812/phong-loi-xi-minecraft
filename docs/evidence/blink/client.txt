@@ -1,0 +1,344 @@
+- distanthorizons 2.4.5-b
+- fabric-api 0.116.19+1.21.1
+- iris 1.8.8+mc1.21.1
+- phongloixi 0.2.0+1.21.1
+- sodium 0.6.13+mc1.21.1
+[21:45:38] [Render thread/INFO] (Minecraft) OpenGL Renderer: NVIDIA GeForce RTX 2050/PCIe/SSE2
+[21:45:39] [Render thread/INFO] (Iris) Profile: MEDIUM (+0 options changed by user)
+[21:45:41] [Render thread/INFO] (Iris) Using shaderpack: ComplementaryReimagined_r5.10.1.zip
+[21:45:54] [Render thread/INFO] (LodRenderer) Renderer setup complete
+PLX CAMERA tick=40 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+PLX CAMERA tick=41 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+PLX CAMERA tick=42 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=43 age=[] z=0.5 energy=2400
+PLX CAMERA tick=43 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=44 age=[] z=0.5 energy=2400
+PLX CAMERA tick=44 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=45 age=[] z=0.5 energy=2400
+PLX CAMERA tick=45 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=46 age=[] z=0.5 energy=2400
+PLX CAMERA tick=46 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=47 age=[] z=0.5 energy=2400
+PLX CAMERA tick=47 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=48 age=[1] z=20.5 energy=2382
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=49 age=[2] z=20.5 energy=2382
+PLX CAMERA tick=49 view=THIRD_PERSON_BACK distance=4.75 fov=75.19
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=50 age=[3] z=20.5 energy=2386
+PLX CAMERA tick=50 view=THIRD_PERSON_BACK distance=6.03 fov=84.08
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=51 age=[4] z=20.5 energy=2388
+PLX CAMERA tick=51 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=52 age=[5] z=20.5 energy=2390
+PLX CAMERA tick=52 view=THIRD_PERSON_BACK distance=6.60 fov=87.98
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=53 age=[6] z=20.5 energy=2392
+PLX CAMERA tick=53 view=THIRD_PERSON_BACK distance=6.54 fov=87.58
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=54 age=[7] z=20.5 energy=2394
+PLX CAMERA tick=54 view=THIRD_PERSON_BACK distance=6.47 fov=87.07
+[21:45:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=55 age=[8] z=20.5 energy=2396
+PLX CAMERA tick=55 view=THIRD_PERSON_BACK distance=6.31 fov=85.97
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=56 age=[9] z=20.5 energy=2398
+PLX CAMERA tick=56 view=THIRD_PERSON_BACK distance=6.11 fov=84.63
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=57 age=[10] z=20.5 energy=2400
+PLX CAMERA tick=57 view=THIRD_PERSON_BACK distance=5.88 fov=83.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=58 age=[11] z=20.5 energy=2400
+PLX CAMERA tick=58 view=THIRD_PERSON_BACK distance=5.63 fov=81.28
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=59 age=[12] z=20.5 energy=2400
+PLX CAMERA tick=59 view=THIRD_PERSON_BACK distance=5.37 fov=79.50
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=60 age=[13] z=20.5 energy=2400
+PLX CAMERA tick=60 view=THIRD_PERSON_BACK distance=5.10 fov=77.61
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=61 age=[14] z=20.5 energy=2400
+PLX CAMERA tick=61 view=THIRD_PERSON_BACK distance=4.84 fov=75.80
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=62 age=[15] z=20.5 energy=2400
+PLX CAMERA tick=62 view=THIRD_PERSON_BACK distance=4.67 fov=74.61
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=63 age=[16] z=20.5 energy=2400
+PLX CAMERA tick=63 view=THIRD_PERSON_BACK distance=4.44 fov=73.08
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=64 age=[17] z=20.5 energy=2400
+PLX CAMERA tick=64 view=THIRD_PERSON_BACK distance=4.26 fov=71.79
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=65 age=[18] z=20.5 energy=2400
+PLX CAMERA tick=65 view=THIRD_PERSON_BACK distance=4.11 fov=70.78
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=66 age=[19] z=20.268351818483286 energy=2400
+PLX CAMERA tick=66 view=THIRD_PERSON_BACK distance=4.03 fov=70.19
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=67 age=[20] z=19.902347691686877 energy=2400
+PLX CAMERA tick=67 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=68 age=[21] z=19.458417116628247 energy=2400
+PLX CAMERA tick=68 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=69 age=[22] z=19.200937383094242 energy=2400
+PLX CAMERA tick=69 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=70 age=[23] z=19.05159913764452 energy=2400
+PLX CAMERA tick=70 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=71 age=[24] z=18.96498295528368 energy=2400
+PLX CAMERA tick=71 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=72 age=[25] z=18.914745569514395 energy=2400
+PLX CAMERA tick=72 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=73 age=[26] z=18.88560788576821 energy=2400
+PLX CAMERA tick=73 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=74 age=[27] z=18.86870802919542 energy=2400
+PLX CAMERA tick=74 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=75 age=[28] z=18.858906112383202 energy=2400
+PLX CAMERA tick=75 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=76 age=[29] z=18.853221000632114 energy=2400
+PLX CAMERA tick=76 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=77 age=[30] z=18.849923635816484 energy=2400
+PLX CAMERA tick=77 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=78 age=[31] z=18.849923635816484 energy=2400
+PLX CAMERA tick=78 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=79 age=[32] z=18.849923635816484 energy=2400
+PLX CAMERA tick=79 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=80 age=[33] z=18.849923635816484 energy=2400
+PLX CAMERA tick=80 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=81 age=[34] z=18.849923635816484 energy=2400
+PLX CAMERA tick=81 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=82 age=[35] z=18.849923635816484 energy=2400
+PLX CAMERA tick=82 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=83 age=[36] z=18.849923635816484 energy=2400
+PLX CAMERA tick=83 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=84 age=[37] z=18.849923635816484 energy=2400
+PLX CAMERA tick=84 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=85 age=[38] z=18.849923635816484 energy=2400
+PLX CAMERA tick=85 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=86 age=[39] z=18.849923635816484 energy=2400
+PLX CAMERA tick=86 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=87 age=[40] z=18.849923635816484 energy=2400
+PLX CAMERA tick=87 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=88 age=[41] z=18.849923635816484 energy=2400
+PLX CAMERA tick=88 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=89 age=[42] z=18.849923635816484 energy=2400
+PLX CAMERA tick=89 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=90 age=[43] z=18.849923635816484 energy=2400
+PLX CAMERA tick=90 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=91 age=[44] z=18.849923635816484 energy=2400
+PLX CAMERA tick=91 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=92 age=[45] z=18.849923635816484 energy=2400
+PLX CAMERA tick=92 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=93 age=[46] z=18.849923635816484 energy=2400
+PLX CAMERA tick=93 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=94 age=[47] z=18.849923635816484 energy=2400
+PLX CAMERA tick=94 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=95 age=[48] z=18.849923635816484 energy=2400
+PLX CAMERA tick=95 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=96 age=[49] z=18.849923635816484 energy=2400
+PLX CAMERA tick=96 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=97 age=[50] z=18.849923635816484 energy=2400
+PLX CAMERA tick=97 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=98 age=[51] z=18.849923635816484 energy=2400
+PLX CAMERA tick=98 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=99 age=[52] z=18.849923635816484 energy=2400
+PLX CAMERA tick=99 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=100 age=[53] z=18.849923635816484 energy=2400
+PLX CAMERA tick=100 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=101 age=[54] z=18.849923635816484 energy=2400
+PLX CAMERA tick=101 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=102 age=[55] z=18.849923635816484 energy=2400
+PLX CAMERA tick=102 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=103 age=[56] z=18.849923635816484 energy=2400
+PLX CAMERA tick=103 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=104 age=[57] z=18.849923635816484 energy=2400
+PLX CAMERA tick=104 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=105 age=[58] z=18.849923635816484 energy=2400
+PLX CAMERA tick=105 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=106 age=[59] z=18.849923635816484 energy=2400
+PLX CAMERA tick=106 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=107 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=107 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=108 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=108 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=109 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=109 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=110 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=110 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=111 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=111 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=112 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=112 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=113 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=113 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=114 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=114 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:45:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=115 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=115 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=116 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=116 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=117 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=117 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=118 age=[] z=18.849923635816484 energy=2400
+PLX CAMERA tick=118 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=119 age=[1] z=38.84992363581648 energy=2382
+PLX CAMERA tick=119 view=THIRD_PERSON_BACK distance=4.12 fov=70.84
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=120 age=[2] z=38.84992363581648 energy=2384
+PLX CAMERA tick=120 view=THIRD_PERSON_BACK distance=5.05 fov=77.27
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=121 age=[3] z=38.84992363581648 energy=2386
+PLX CAMERA tick=121 view=THIRD_PERSON_BACK distance=5.98 fov=83.71
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=122 age=[4] z=38.84992363581648 energy=2388
+PLX CAMERA tick=122 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=123 age=[5,1] z=58.84992363581648 energy=2372
+PLX CAMERA tick=123 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=124 age=[6,2] z=58.84992363581648 energy=2372
+PLX CAMERA tick=124 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=125 age=[7,3] z=58.84992363581648 energy=2376
+PLX CAMERA tick=125 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=126 age=[8,4] z=58.84992363581648 energy=2378
+PLX CAMERA tick=126 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=127 age=[9,5] z=58.84992363581648 energy=2380
+PLX CAMERA tick=127 view=THIRD_PERSON_BACK distance=6.59 fov=87.96
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=128 age=[10,6] z=58.84992363581648 energy=2382
+PLX CAMERA tick=128 view=THIRD_PERSON_BACK distance=6.55 fov=87.65
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=129 age=[11,7,1] z=78.84992363581648 energy=2366
+PLX CAMERA tick=129 view=THIRD_PERSON_BACK distance=6.50 fov=87.32
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=130 age=[12,8,2] z=78.84992363581648 energy=2368
+PLX CAMERA tick=130 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=131 age=[13,9,3] z=78.84992363581648 energy=2370
+PLX CAMERA tick=131 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=132 age=[14,10,4] z=78.84992363581648 energy=2372
+PLX CAMERA tick=132 view=THIRD_PERSON_BACK distance=6.60 fov=88.00
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=133 age=[15,11,5] z=78.84992363581648 energy=2374
+PLX CAMERA tick=133 view=THIRD_PERSON_BACK distance=6.60 fov=87.97
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=134 age=[16,12,6] z=78.84992363581648 energy=2376
+PLX CAMERA tick=134 view=THIRD_PERSON_BACK distance=6.55 fov=87.65
+[21:46:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=135 age=[17,13,7] z=78.84992363581648 energy=2378
+PLX CAMERA tick=135 view=THIRD_PERSON_BACK distance=6.45 fov=86.95
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=136 age=[18,14,8] z=78.84992363581648 energy=2380
+PLX CAMERA tick=136 view=THIRD_PERSON_BACK distance=6.30 fov=85.90
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=137 age=[19,15,9] z=78.84992363581648 energy=2382
+PLX CAMERA tick=137 view=THIRD_PERSON_BACK distance=6.10 fov=84.54
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=138 age=[20,16,10] z=78.84992363581648 energy=2384
+PLX CAMERA tick=138 view=THIRD_PERSON_BACK distance=5.88 fov=83.00
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=139 age=[21,17,11] z=78.84992363581648 energy=2386
+PLX CAMERA tick=139 view=THIRD_PERSON_BACK distance=5.61 fov=81.13
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=140 age=[22,18,12] z=78.84992363581648 energy=2388
+PLX CAMERA tick=140 view=THIRD_PERSON_BACK distance=5.42 fov=79.83
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=141 age=[23,19,13] z=78.84992363581648 energy=2390
+PLX CAMERA tick=141 view=THIRD_PERSON_BACK distance=5.14 fov=77.92
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=142 age=[24,20,14] z=78.84992363581648 energy=2392
+PLX CAMERA tick=142 view=THIRD_PERSON_BACK distance=4.89 fov=76.17
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=143 age=[25,21,15] z=78.84992363581648 energy=2394
+PLX CAMERA tick=143 view=THIRD_PERSON_BACK distance=4.65 fov=74.49
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=144 age=[26,22,16] z=78.84992363581648 energy=2396
+PLX CAMERA tick=144 view=THIRD_PERSON_BACK distance=4.42 fov=72.93
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=145 age=[27,23,17] z=78.84992363581648 energy=2398
+PLX CAMERA tick=145 view=THIRD_PERSON_BACK distance=4.24 fov=71.69
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=146 age=[28,24,18] z=78.84992363581648 energy=2400
+PLX CAMERA tick=146 view=THIRD_PERSON_BACK distance=4.11 fov=70.73
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=147 age=[29,25,19] z=78.84992363581648 energy=2400
+PLX CAMERA tick=147 view=THIRD_PERSON_BACK distance=4.02 fov=70.17
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=148 age=[30,26,20] z=78.84992363581648 energy=2400
+PLX CAMERA tick=148 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=149 age=[31,27,21] z=78.84992363581648 energy=2400
+PLX CAMERA tick=149 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=150 age=[32,28,22] z=79.64992363581648 energy=2399
+PLX CAMERA tick=150 view=THIRD_PERSON_BACK distance=4.01 fov=70.04
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=151 age=[33,29,23] z=80.99392363581647 energy=2398
+PLX CAMERA tick=151 view=THIRD_PERSON_BACK distance=4.16 fov=71.12
+[21:46:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=152 age=[34,30,24] z=82.70784363581647 energy=2397
+PLX CAMERA tick=152 view=THIRD_PERSON_BACK distance=4.79 fov=75.45
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=153 age=[35,31,25] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=154 age=[36,32,26] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=155 age=[37,33,27] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=156 age=[38,34,28] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=157 age=[39,35,29] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=158 age=[40,36,30] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=159 age=[41,37,31] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=160 age=[42,38,32] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=161 age=[43,39,33] z=91.3945824167957 energy=2393
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=162 age=[44,40,34] z=91.3945824167957 energy=2393
+PLX CAMERA tick=162 view=THIRD_PERSON_BACK distance=5.82 fov=82.60
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=163 age=[45,41,35] z=96.28092797811196 energy=2380
+PLX CAMERA tick=163 view=THIRD_PERSON_BACK distance=5.82 fov=82.60
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=164 age=[46,42,36] z=114.5283462017291 energy=2369
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=165 age=[47,43,37] z=114.5283462017291 energy=2369
+[21:46:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=166 age=[48,44,38] z=114.5283462017291 energy=2369
+PLX CAMERA tick=166 view=THIRD_PERSON_BACK distance=5.53 fov=80.61
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=167 age=[49,45,39] z=115.43717741050973 energy=2372
+PLX CAMERA tick=167 view=THIRD_PERSON_BACK distance=5.52 fov=80.55
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=168 age=[50,46,40] z=116.79596046335885 energy=2371
+PLX CAMERA tick=168 view=THIRD_PERSON_BACK distance=5.74 fov=82.04
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=169 age=[51,47,41] z=118.51993293929625 energy=2370
+PLX CAMERA tick=169 view=THIRD_PERSON_BACK distance=5.82 fov=82.60
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=170 age=[52,48,42] z=121.6361689674434 energy=2369
+PLX CAMERA tick=170 view=THIRD_PERSON_BACK distance=5.82 fov=82.59
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=171 age=[53,49,43] z=122.29965111925902 energy=2371
+PLX CAMERA tick=171 view=THIRD_PERSON_BACK distance=5.74 fov=82.06
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=172 age=[54,50,44] z=122.68447076731209 energy=2373
+PLX CAMERA tick=172 view=THIRD_PERSON_BACK distance=5.57 fov=80.87
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=173 age=[55,51,45] z=122.90766616318287 energy=2375
+PLX CAMERA tick=173 view=THIRD_PERSON_BACK distance=5.43 fov=79.88
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=174 age=[56,52,46] z=123.03711949278792 energy=2377
+PLX CAMERA tick=174 view=THIRD_PERSON_BACK distance=5.16 fov=78.02
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=175 age=[57,53,47] z=123.11220242395885 energy=2379
+PLX CAMERA tick=175 view=THIRD_PERSON_BACK distance=4.88 fov=76.08
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=176 age=[58,54,48] z=123.15575052403798 energy=2381
+PLX CAMERA tick=176 view=THIRD_PERSON_BACK distance=4.61 fov=74.20
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=177 age=[59,55,49] z=123.18100842208388 energy=2383
+PLX CAMERA tick=177 view=THIRD_PERSON_BACK distance=4.36 fov=72.50
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=178 age=[56,50] z=123.1956580029505 energy=2385
+PLX CAMERA tick=178 view=THIRD_PERSON_BACK distance=4.16 fov=71.10
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=179 age=[57,51] z=123.1956580029505 energy=2387
+PLX CAMERA tick=179 view=THIRD_PERSON_BACK distance=4.04 fov=70.26
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=180 age=[58,52] z=123.1956580029505 energy=2389
+PLX CAMERA tick=180 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=181 age=[59,53] z=123.1956580029505 energy=2391
+PLX CAMERA tick=181 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=182 age=[54] z=123.1956580029505 energy=2393
+PLX CAMERA tick=182 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=183 age=[55] z=123.1956580029505 energy=2395
+PLX CAMERA tick=183 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=184 age=[56] z=123.1956580029505 energy=2397
+PLX CAMERA tick=184 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+[21:46:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BLINK tick=185 age=[57] z=123.1956580029505 energy=2399
+PLX CAMERA tick=185 view=THIRD_PERSON_BACK distance=4.00 fov=70.00
+PLX CAMERA tick=186 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=187 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=188 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=189 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=190 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=191 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=192 view=FIRST_PERSON distance=0.00 fov=70.09
+PLX CAMERA tick=193 view=FIRST_PERSON distance=0.00 fov=75.01
+PLX CAMERA tick=194 view=FIRST_PERSON distance=0.00 fov=84.27
+PLX CAMERA tick=195 view=FIRST_PERSON distance=0.00 fov=88.00
+PLX CAMERA tick=196 view=FIRST_PERSON distance=0.00 fov=87.98
+PLX CAMERA tick=197 view=FIRST_PERSON distance=0.00 fov=87.76
+PLX CAMERA tick=198 view=FIRST_PERSON distance=0.00 fov=87.03
+PLX CAMERA tick=199 view=FIRST_PERSON distance=0.00 fov=85.90
+PLX CAMERA tick=200 view=FIRST_PERSON distance=0.00 fov=84.54
+PLX CAMERA tick=201 view=FIRST_PERSON distance=0.00 fov=82.87
+PLX CAMERA tick=202 view=FIRST_PERSON distance=0.00 fov=81.63
+PLX CAMERA tick=203 view=FIRST_PERSON distance=0.00 fov=79.86
+PLX CAMERA tick=204 view=FIRST_PERSON distance=0.00 fov=78.07
+PLX CAMERA tick=205 view=FIRST_PERSON distance=0.00 fov=76.24
+PLX CAMERA tick=206 view=FIRST_PERSON distance=0.00 fov=74.58
+PLX CAMERA tick=207 view=FIRST_PERSON distance=0.00 fov=73.08
+PLX CAMERA tick=208 view=FIRST_PERSON distance=0.00 fov=71.81
+PLX CAMERA tick=209 view=FIRST_PERSON distance=0.00 fov=70.82
+PLX CAMERA tick=210 view=FIRST_PERSON distance=0.00 fov=70.21
+PLX CAMERA tick=211 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=212 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=213 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=214 view=FIRST_PERSON distance=0.00 fov=70.15
+PLX CAMERA tick=215 view=FIRST_PERSON distance=0.00 fov=71.31
+PLX CAMERA tick=216 view=FIRST_PERSON distance=0.00 fov=73.75
+PLX CAMERA tick=217 view=FIRST_PERSON distance=0.00 fov=76.79
+PLX CAMERA tick=218 view=FIRST_PERSON distance=0.00 fov=79.71
+PLX CAMERA tick=219 view=FIRST_PERSON distance=0.00 fov=81.82
+PLX CAMERA tick=220 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=221 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=222 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=223 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=224 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=225 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=226 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=227 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=228 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=229 view=FIRST_PERSON distance=0.00 fov=82.60
+PLX CAMERA tick=230 view=FIRST_PERSON distance=0.00 fov=82.51
+PLX CAMERA tick=231 view=FIRST_PERSON distance=0.00 fov=81.98
+PLX CAMERA tick=232 view=FIRST_PERSON distance=0.00 fov=80.84
+PLX CAMERA tick=233 view=FIRST_PERSON distance=0.00 fov=79.33
+PLX CAMERA tick=234 view=FIRST_PERSON distance=0.00 fov=78.16
+PLX CAMERA tick=235 view=FIRST_PERSON distance=0.00 fov=76.30
+PLX CAMERA tick=236 view=FIRST_PERSON distance=0.00 fov=74.37
+PLX CAMERA tick=237 view=FIRST_PERSON distance=0.00 fov=72.67
+PLX CAMERA tick=238 view=FIRST_PERSON distance=0.00 fov=71.27
+PLX CAMERA tick=239 view=FIRST_PERSON distance=0.00 fov=70.34
+PLX CAMERA tick=240 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=241 view=FIRST_PERSON distance=0.00 fov=70.00
+PLX CAMERA tick=242 view=FIRST_PERSON distance=0.00 fov=70.00
+BUILD SUCCESSFUL in 1m 4s

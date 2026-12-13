@@ -3,7 +3,7 @@
   "package": "vn.plx.mixin.client",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ShakeMixin", "BodyMixin", "LimbsMixin"
+    "ShakeMixin", "LensMixin", "BodyMixin", "LimbsMixin"
   ],
   "injectors": {
     "defaultRequire": 1

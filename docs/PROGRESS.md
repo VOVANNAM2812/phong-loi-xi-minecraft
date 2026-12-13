@@ -33,3 +33,18 @@ Sau khi mở ảnh thật thấy góc lăn sai trục, sửa thứ tự xoay. .\
 ## Mốc 06 · bàn giao nguồn f943447
 git clone --single-branch --branch implementation/phong-loi-xi https://github.com/VOVANNAM2812/phong-loi-xi-minecraft.git vào thư mục tạm trống. git status -sb sạch. .\gradlew.bat clean build exit 0 sau 1m16 (dùng cache Gradle máy). python tools/release.py exit 0, 84 entry, hai refmap, 10 âm thanh, đúng JAR remap. Get-FileHash hai bản trùng 8efd5b4d995560ad503bff684d3a72c248fb2f158daec33f918041f5e5625b1e. Đóng gói dist từ clone. python tools/check_kit.py đạt 52/52.
 Còn kiểm thử dedicated sau khi chủ server chấp nhận EULA, hai client thật và các ca PARTIAL trong TEST_REPORT. Không sửa main, PR #1 hoặc profile Minecraft. Các mốc đã push trên implementation/phong-loi-xi gồm 4dbef5e, bfaed81, c851e63, a0c5fd6 và f943447. Commit kế tiếp thêm dist và bằng chứng đối chiếu.
+
+## 0.2.0 · năng lượng và dịch chuyển
+Từ 1d218d9, tăng trần lên 2.400, giữ tỷ lệ bản cũ, đổi pose_v3 sang unsigned short và HUD theo tỷ lệ. Chỉ cộng phí đào cho tick tunnel có mutation thành công, không tính crater sét. Blink 4 tick, vòng xung điện theo trục dịch chuyển tồn tại 60 tick. .\gradlew.bat -Pqa test runServer exit 0, 10 unit và 2 GameTest đạt. Tiếp tục đo vòng, đối chiếu hiển thị và phí đào trong client Survival thử độc lập.
+
+## 0.2.0 · đối chiếu vòng điện
+
+Đã thử bản nét điện và hai cách vẽ atlas bằng .\gradlew.bat -Pqa -Pfilm runClient ở 960×540 với Complementary Medium. Cả hai lần thử atlas đều exit 0. Lớp phát sáng đơn bị mây che và cháy trắng trên nền trời. Lớp trong suốt có chiều sâu hiện rõ lõi và tia nhưng thiếu sáng. Chỉnh đường cong cường độ và màu, tạo lại bằng java -Xmx256m art/Vortex.java. Tiếp tục đối chiếu khi ghép hai lượt vẽ, thử bay lệch khỏi tâm và kiểm thử phí đào khi có cả hố sét.
+
+## 0.2.0 · camera
+
+Hai lượt vẽ giữ vành điện nổi khi bật mây. Đã thử .\gradlew.bat -Pqa -Pfilm runClient và xem ảnh nhân vật bay lệch khỏi vòng. .\gradlew.bat -Pqa test runServer exit 0 với kiểm thử phá đá khi ngân sách bằng 0, đào thật và đào không khí khi có hố sét. Bổ sung cờ BLINKED trong pose_v3 cho nhân vật vừa dịch chuyển, mở góc nhìn và tăng chiều dài camera trước hàm clipToSpace. Tiếp theo đo ma trận chiếu, khoảng cách, thời gian hồi về ở hai góc nhìn và đóng gói.
+
+## 0.2.0 · kết quả kiểm thử
+
+.\gradlew.bat -Pqa -Pfilm runClient exit 0. Đo khoảng cách từ 4 lên 6,6 và góc dọc 70° lên 88° khi blink, 5,82 và 82,6° khi boost. Xác nhận trả về 4 và 70°, giữ mắt tại chỗ ở ngôi thứ nhất. Thấy 3 vòng cùng tồn tại. Ghép 203 ảnh bằng ffmpeg -framerate 20 -i take-%04d.png -an -c:v libx264 -threads 3 -crf 16 -pix_fmt yuv420p -movflags +faststart demo.mp4, giải mã lại đủ 203 khung. .\gradlew.bat -Pqa test runServer đạt 10 + 2. .\gradlew.bat clean build exit 0, 10 test, JAR remap 1.847.049 byte. python tools/check_kit.py đạt 52/52. Tiếp theo đóng gói, kiểm hash và cập nhật bản cài riêng.

@@ -35,8 +35,10 @@ with zipfile.ZipFile(jar) as z:
     assets='assets/phongloixi/'
     for locale in ('en_us','vi_vn'):
         assert json.loads(z.read(assets+'lang/'+locale+'.json'))['item.phongloixi.seal']
-    for image in ('wing','veins','item/seal'):
+    for image in ('wing','veins','vortex','item/seal'):
         assert z.read(assets+'textures/'+image+'.png').startswith(b'\x89PNG')
+    assert z.read(assets+'textures/vortex.png') == (root/'src/main/resources'/assets/'textures/vortex.png').read_bytes()
+    assert 'vn/plx/BlinkRing.class' in names
     events=json.loads(z.read(assets+'sounds.json'))
     assert len(events)==10
     for sound in events:
