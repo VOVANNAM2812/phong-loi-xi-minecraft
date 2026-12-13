@@ -12,7 +12,8 @@ loom {
         }
     }
     runs {
-        server { runDir 'run-server' }
+        server { runDir (project.hasProperty('qa') ? 'run/qa-server' : 'run-server') }
+        client { runDir (project.hasProperty('qa') ? 'run/qa-client' : 'run') }
     }
 }
 repositories { mavenCentral() }
@@ -65,8 +66,10 @@ if (providers.gradleProperty('qa').isPresent()) {
     }
     tasks.named('runClient') {
         jvmArgs '-XX:ActiveProcessorCount=3', '-XX:+UseSerialGC'
-        maxHeapSize = '1400m'
+        maxHeapSize = '3072m'
         workingDir = file('run/qa-client')
         doFirst { workingDir.mkdirs() }
     }
 }
+
+
