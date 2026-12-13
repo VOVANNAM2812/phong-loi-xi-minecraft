@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "phongloixi",
+  "version": "${version}",
+  "name": "Phong Lôi Xí",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "vn.plx.Storm"
+    ],
+    "client": [
+      "vn.plx.Wings"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.19"
+  },
+  "mixins": [
+    "phongloixi.mixins.json", {"config":"phongloixi.client.json","environment":"client"}
+  ]
+}

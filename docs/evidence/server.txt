@@ -1,0 +1,15 @@
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+PostureTest > tiltTracksSpeedAndAltitudeWithoutSnapping() PASSED
+PostureTest > turnDirectionAndWrap() PASSED
+	- fabricloader 0.20.1
+	- minecraft 1.21.1
+	- phongloixi 0.1.0+1.21.1
+[21:00:14] [Server thread/INFO] (Minecraft) ========= 2 GAME TESTS COMPLETE IN 3.325 s ======================
+[21:00:14] [Server thread/INFO] (Minecraft) All 2 required tests passed :)
+[21:00:15] [Server thread/INFO] (Minecraft) Game test server shutting down
+BUILD SUCCESSFUL in 24s

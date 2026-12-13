@@ -1,0 +1,13 @@
+> Task :compileJava
+> Task :compileClientJava
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+PostureTest > tiltTracksSpeedAndAltitudeWithoutSnapping() PASSED
+PostureTest > turnDirectionAndWrap() PASSED
+> Task :remapJar
+BUILD SUCCESSFUL in 1m 16s
+10 actionable tasks: 10 executed

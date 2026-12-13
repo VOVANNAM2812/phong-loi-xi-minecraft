@@ -19,3 +19,9 @@ original wing geometry, textures and sounds and record third-party library licen
 
 Image transforms are documented in references/frames.json: orientation correction and
 panel crop where applicable; no AI reconstruction, upscaling or watermark removal was used.
+
+The original procedural model, texture generators, noise synthesis and generated mod assets
+are also licensed under the repository MIT license. Minecraft gameplay captures in docs/evidence
+document tests. Game and third-party shader content in them belongs to the respective owners.
+Gradle Wrapper is distributed under Apache-2.0. Other dependency license identifiers and
+upstream links are recorded in config/stack.lock.json. Not an official Minecraft product.

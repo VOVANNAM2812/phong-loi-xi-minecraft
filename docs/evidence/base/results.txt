@@ -1,0 +1,16 @@
+	- fabric-api 0.116.19+1.21.1
+	- phongloixi 0.1.0+1.21.1
+[20:39:13] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=18 location=(0.5, -58.346270382411404, 0.5) state=true FPS=35
+[20:39:14] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=30 location=(0.5, -58.346270382411404, 0.5) state=true FPS=57
+[20:39:15] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=52 location=(0.5, -58.346270382411404, 0.5) state=true FPS=60
+[20:39:16] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=68 location=(0.5, -58.346270382411404, 0.5) state=true FPS=60
+[20:39:16] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=73 location=(0.5, -58.346270382411404, 0.5) state=true FPS=59
+[20:39:17] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=98 location=(0.5, -58.346270382411404, 0.5) state=true FPS=59
+[20:39:18] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=113 location=(0.5, -58.346270382411404, 0.5) state=true FPS=59
+[20:39:19] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=133 location=(0.5, -58.346270382411404, 13.044658780979198) state=true FPS=59
+[20:39:20] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=148 location=(0.5, -58.346270382411404, 50.18859772870926) state=true FPS=59
+[20:39:21] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=171 location=(0.5, -58.346270382411404, 68.62504625442836) state=true FPS=59
+[20:39:21] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=178 location=(0.5000000000000024, -58.346270382411404, 48.625046254428355) state=true FPS=59
+[20:39:23] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=202 location=(0.5000000000000024, -58.346270382411404, 48.625046254428355) state=true FPS=59
+[20:39:23] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=217 location=(0.5000000000000024, -58.81042975736685, 48.625046254428355) state=false FPS=60
+BUILD SUCCESSFUL in 49s
