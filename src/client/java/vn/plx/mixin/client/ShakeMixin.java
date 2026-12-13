@@ -19,4 +19,3 @@ abstract class ShakeMixin {
         setRotation(camera.getYaw()+amp*(float)Math.sin(2.4*t),camera.getPitch()+amp*(float)Math.cos(2.94*t));
     }
 }
-

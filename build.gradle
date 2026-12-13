@@ -51,7 +51,7 @@ if (providers.gradleProperty('qa').isPresent()) {
         doLast {
             def dest = file("$destinationDir/fabric.mod.json")
             def meta = new groovy.json.JsonSlurper().parse(dest)
-            meta.entrypoints['fabric-gametest'] = ['vn.plx.TunnelTest']
+            meta.entrypoints['fabric-gametest'] = ['vn.plx.TunnelTest', 'vn.plx.SurvivalTest']
             if (file('src/qa/client/vn/plx/Showcase.java').exists()) {
                 meta.entrypoints.client.add('vn.plx.Showcase')
             }
@@ -66,10 +66,9 @@ if (providers.gradleProperty('qa').isPresent()) {
     }
     tasks.named('runClient') {
         jvmArgs '-XX:ActiveProcessorCount=3', '-XX:+UseSerialGC'
-        maxHeapSize = '3072m'
+        maxHeapSize = '5120m'
+        args '--width', (project.hasProperty('film') ? '960' : '1920'), '--height', (project.hasProperty('film') ? '540' : '1080')
         workingDir = file('run/qa-client')
         doFirst { workingDir.mkdirs() }
     }
 }
-
-

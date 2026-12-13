@@ -57,4 +57,3 @@ for name,seconds in dict(deploy=.85,retract=.73,hum=2.6,wind=.83,blink=.65,shot=
     data,sr=sf.read(out/(name+'.ogg'))
     assert sr==rate and len(data)==len(t) and .01<np.std(data) and max(abs(data))<1.0
     print(name,len(data),round(max(abs(data)),3),round(np.std(data),3))
-

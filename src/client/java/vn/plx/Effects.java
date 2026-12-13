@@ -13,6 +13,10 @@ final class Effects {
         boolean dead(){return Wings.clock-born>=life;}
     }
     static void add(Net.Flash fx){
+        if (fx.type()==CANCEL) {
+            events.removeIf(e->e.fx.type()==WARN && e.fx.start().equals(fx.start()));
+            return;
+        }
         if (events.size()>=Tuning.bursts) events.removeFirst();
         events.add(new Effect(fx,Wings.clock,switch(fx.type()){
             case WARN->30; case RIFT,THUNDER->12;case IMPACT->8;default->4;
@@ -36,7 +40,7 @@ final class Effects {
                     Vec3d offset=new Vec3d(-step.z,0,step.x).normalize().multiply(.43*h);
                     var point=pos.add(offset).add(0,1.11+.10*Math.sin(j+h),0);
                     float fade=1-j/(float)Tuning.length;
-                    if (last!=null) arc(m,v,last,point,3,j+17*h,.039f*fade,(int)(220*fade),false);
+                    if (last!=null) arc(m,v,last,point,3,j+17*h,.059f*fade,(int)(220*fade),false);
                     j++;last=point;
                 }
             }
@@ -81,7 +85,7 @@ final class Effects {
     static void arc(MatrixStack m,VertexConsumer v,Vec3d a,Vec3d b,int steps,int seed,float width,int alpha,boolean gold) {
         var rand=new Random(seed);
         Vec3d d=b.subtract(a);
-        double noise=Math.min(.83,d.length()/steps*.46);
+        double noise=Math.min(steps==3?.14:.83,d.length()/steps*.46);
         Vec3d prev=a;
         for(int i=1;i<=steps;i++) {
             Vec3d to=i==steps?b:a.add(d.multiply((double)i/steps))

@@ -137,7 +137,7 @@ print("== 6. Relative Markdown links ==")
 link_re = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 checked = 0
 for md in sorted(ROOT.rglob("*.md")):
-    if ".git" in md.parts:
+    if any(part in {".git", ".gradle", "run", "run-server", "build", ".venv"} for part in md.relative_to(ROOT).parts):
         continue
     text = md.read_text(encoding="utf-8", errors="replace")
     for target in link_re.findall(text):

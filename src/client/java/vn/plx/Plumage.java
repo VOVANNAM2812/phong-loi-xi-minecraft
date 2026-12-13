@@ -29,17 +29,17 @@ final class Plumage extends FeatureRenderer<AbstractClientPlayerEntity,PlayerEnt
         m.push();
         getContextModel().body.rotate(m);
         m.translate(0,.18,.17);
-        m.multiply(POSITIVE_Z.rotationDegrees(a.bank));
+        float tuck=Math.min(1,a.sample(partial).lean()/85f);
         for(int layer=0;layer<(d<38?2:1);layer++) {
             var vertices=out.getBuffer(layer==0?FEATHERS:VEINS);
             for(int side:new int[]{-1,1}) {
                 m.push();
                 m.scale(side,1,1);
-                m.translate(.119,0,layer==1?.001:0);
+                m.translate(.119,0,0);
                 m.scale(u,.4f+.6f*u,u);
-                float beat=MathHelper.sin(time*.19f)*(1-a.sweep*.85f);
-                m.multiply(POSITIVE_Y.rotationDegrees(-10-43*a.sweep-52*(1-u)));
-                m.multiply(POSITIVE_Z.rotationDegrees(57*(1-u)-6-10*a.hover-8*a.cast+beat*6));
+                float beat=MathHelper.sin(time*.16f)*(1-a.sweep*.85f)*(1-.5f*a.hover);
+                m.multiply(POSITIVE_Y.rotationDegrees(-10-17*a.sweep-52*(1-u)));
+                m.multiply(POSITIVE_Z.rotationDegrees(57*(1-u)-6+59*tuck-10*a.hover-8*a.cast+beat*6));
                 int lum=layer==1?SUN:Math.max(0x90,light&255)|(light&0xffff0000);
                 // Root coverts, then elbow and swept outer primaries.
                 for(int i=0;i<6;i++) plume(m,vertices,lum,3,0,0,.044f-i*.011f,
@@ -67,8 +67,8 @@ final class Plumage extends FeatureRenderer<AbstractClientPlayerEntity,PlayerEnt
             for(int sign:new int[]{-1,1}){
                 m.push();m.scale(sign,1,1);
                 m.translate(.12,0,.12);
-                m.multiply(POSITIVE_Y.rotationDegrees(-10-43*a.sweep-52*(1-u)));
-                m.multiply(POSITIVE_Z.rotationDegrees(57*(1-u)-6-10*a.hover-8*a.cast+MathHelper.sin(time*.19f)*5));
+                m.multiply(POSITIVE_Y.rotationDegrees(-10-17*a.sweep-52*(1-u)));
+                m.multiply(POSITIVE_Z.rotationDegrees(57*(1-u)-6+59*tuck-10*a.hover-8*a.cast+MathHelper.sin(time*.19f)*5));
                 m.scale(u,u,u);
                 for(int i=0;i<Tuning.branches;i++) {
                     float f=i/(float)Tuning.branches;
@@ -100,7 +100,7 @@ final class Plumage extends FeatureRenderer<AbstractClientPlayerEntity,PlayerEnt
     static void point(MatrixStack.Entry mat,VertexConsumer v,int light,int row,float len,float width,float u,int h,int face){
         float taper=(1-u)*(.61f+2.1f*u);
         float bend=len*(.17f*u-.24f*u*u);
-        v.vertex(mat,len*u,bend+width*h*taper,(h==0?width*.24f*face*taper:0)-u*u*.08f)
+        v.vertex(mat,len*u,bend+width*h*taper,((h==0?width*.24f*taper:0)*face+(light==SUN?.0016f*face:0))-u*u*.08f)
             .color(0xffffffff).texture(.002f+.996f*u,(row+.5f+h*.49f)*.25f)
             .overlay(OverlayTexture.DEFAULT_UV).light(light).normal(mat,0,.2f*h,face);
     }

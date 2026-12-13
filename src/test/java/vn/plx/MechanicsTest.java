@@ -69,4 +69,3 @@ class MechanicsTest {
         } finally {for(var q:all) q.clear();}
     }
 }
-

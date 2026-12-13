@@ -1,0 +1,24 @@
+	- fabric-api 0.116.19+1.21.1
+	- iris 1.8.8+mc1.21.1
+	- phongloixi 0.1.0+1.21.1
+	- sodium 0.6.13+mc1.21.1
+[20:41:51] [Render thread/INFO] (Minecraft) OpenGL Renderer: NVIDIA GeForce RTX 2050/PCIe/SSE2
+[20:41:51] [Render thread/INFO] (Iris) Profile: MEDIUM (+0 options changed by user)
+[20:41:52] [Render thread/INFO] (Iris) Using shaderpack: ComplementaryReimagined_r5.10.1.zip
+[20:42:19] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=18 location=(0.5, -54.346270382411404, 0.5) state=true FPS=24
+[20:42:19] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=30 location=(0.5, -54.346270382411404, 0.5) state=true FPS=24
+[20:42:20] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=44 location=(0.5, -54.346270382411404, 0.5) state=true FPS=56
+[20:42:20] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=52 location=(0.5, -54.346270382411404, 0.5) state=true FPS=59
+[20:42:21] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=68 location=(0.5, -54.346270382411404, 0.5) state=true FPS=59
+[20:42:22] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=73 location=(0.5, -54.346270382411404, 0.5) state=true FPS=60
+[20:42:23] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=98 location=(0.5, -54.346270382411404, 0.5) state=true FPS=59
+[20:42:24] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=113 location=(0.5, -54.346270382411404, 0.5) state=true FPS=59
+[20:42:25] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=133 location=(0.5, -54.346270382411404, 13.044658780979198) state=true FPS=60
+[20:42:25] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=140 location=(0.5, -54.35834313775404, 30.211480493393736) state=true FPS=60
+[20:42:25] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=148 location=(0.5, -54.36728077711761, 50.18855383448487) state=true FPS=60
+[20:42:26] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=171 location=(0.5, -54.37198611053451, 68.62499622041433) state=true FPS=58
+[20:42:27] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=178 location=(0.5000000000000024, -54.37198611053451, 48.62499622041433) state=true FPS=59
+[20:42:27] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=190 location=(0.5000000000000024, -54.37198611053451, 48.62499622041433) state=true FPS=59
+[20:42:28] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=202 location=(0.5000000000000024, -54.37198611053451, 48.62499622041433) state=true FPS=60
+[20:42:29] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=217 location=(0.5000000000000024, -54.83614548548995, 48.62499622041433) state=false FPS=59
+BUILD SUCCESSFUL in 1m 4s

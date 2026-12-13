@@ -21,11 +21,14 @@ final class Flight {
     private record Bolt(Vec3d at,Vec3d step,int ttl) {}
     private Vec3d velocity=Vec3d.ZERO, aim;
     private boolean open,hover,drill,fast;
-    private int deploy,charge,cast,toggle,previous;
+    private int deploy,charge,cast,toggle,previous,warningDelay;
     private Reserve power;
+    private Posture body;
+    private Vec3d actual=Vec3d.ZERO;
 
     Flight(ServerPlayerEntity p) {
         this.p=p;
+        body=Posture.upright(p.getYaw());
         power=p.getAttachedOrElse(Storm.POWER,Reserve.FULL);
     }
     static boolean allowed(ServerPlayerEntity p) {
@@ -35,11 +38,12 @@ final class Flight {
     Net.Pose pose() {
         int flags=(open?Net.ACTIVE:0)|(hover?Net.STILL:0)|(fast?Net.FAST:0)
             |(drill?Net.DRILL:0)|(cast>0 || charge>0?Net.CAST:0);
-        return new Net.Pose(p.getId(),flags,power.energy(),charge,p.getPos(),velocity);
+        return new Net.Pose(p.getId(),flags,power.energy(),charge,p.getPos(),actual,body);
     }
     void stop() {
         boolean was=open;
         open=hover=fast=drill=false; velocity=Vec3d.ZERO;
+        if (charge>0 && !p.isRemoved()) flash(CANCEL,aim,aim);
         charge=cast=deploy=0; bolts.clear();quarry.clear();
         p.removeAttached(Storm.TARGET);
         if (was && !p.isRemoved()) {
@@ -58,6 +62,7 @@ final class Flight {
         int keys=input.sample(tick);
         if (toggle>0) toggle--;
         if (cast>0) cast--;
+        if (warningDelay>0) warningDelay--;
         if (has(keys,OPEN) && toggle==0 && ServerPlayNetworking.canSend(p,Net.Pose.ID)) {
             toggle=10;
             if (open) {
@@ -65,7 +70,7 @@ final class Flight {
                 Storm.sound(p,"retract",.7f);
                 p.requestTeleport(p.getX(),p.getY(),p.getZ());
             } else {
-                open=true; deploy=8;
+                open=true; deploy=8;body=Posture.upright(p.getYaw());actual=Vec3d.ZERO;
                 p.setAttached(Storm.TARGET,p.getPos());
                 Storm.sound(p,"deploy",.8f);
             }
@@ -74,13 +79,15 @@ final class Flight {
         if (open) {
             if (has(keys,HOVER)) hover=!hover;
             if (has(keys,DIG) && Rules.terrain && p.canModifyBlocks()) drill=!drill;
+            actual=Vec3d.ZERO;
             if (deploy>0) deploy--;
             else active(keys,tick,budget);
+            body=body.step(actual,p.getYaw(),hover);
             p.fallDistance=0;
             p.setVelocity(Vec3d.ZERO);
             p.networkHandler.syncWithPlayerPosition();
             p.getServerWorld().getChunkManager().updatePosition(p);
-            sync(previous!=pose().flags() || tick%4==0);
+            sync(previous!=pose().flags() || tick%2==0);
         }
         if (!power.equals(old)) p.setAttached(Storm.POWER,power);
     }
@@ -90,7 +97,7 @@ final class Flight {
         power=next;
         return true;
     }
-    private void active(int keys,int tick,Quarry.Budget budget) {
+    void active(int keys,int tick,Quarry.Budget budget) {
         var w=p.getServerWorld();
         var look=p.getRotationVec(1);
         if (has(keys,BLINK)) {
@@ -107,8 +114,9 @@ final class Flight {
             Storm.sound(p,"shot",.7f);cast=7;
         }
         for(int n=bolts.size();n>0;n--) advance(w,bolts.remove());
-        if (has(keys,CHARGE) && power.storm()==0 && (power.energy()>=40 || (p.isCreative() && Rules.free))) {
+        if (has(keys,CHARGE) && (charge>0 || warningDelay==0) && power.storm()==0 && (power.energy()>=40 || (p.isCreative() && Rules.free))) {
             if (charge==0) {
+                warningDelay=30;
                 aim=trace(w,p.getEyePos(),look,32);
                 flash(WARN,aim,aim);Storm.sound(p,"charge",.7f);
             }
@@ -118,7 +126,10 @@ final class Flight {
                 }
                 charge=0;
             }
-        } else charge=0;
+        } else {
+            if (charge>0) flash(CANCEL,aim,aim);
+            charge=0;
+        }
 
         int forward=axis(keys,FORWARD,BACK), side=axis(keys,LEFT,RIGHT),up=axis(keys,UP,DOWN);
         fast=!hover && has(keys,BOOST) && pay(BOOST);
@@ -139,6 +150,7 @@ final class Flight {
             Vec3d before=p.getPos();
             p.move(MovementType.SELF,velocity);
             velocity=p.getPos().subtract(before);
+            actual=velocity;
         } else if (!loaded) velocity=Vec3d.ZERO;
         if (fast && tick%16==0) Storm.sound(p,"wind",.5f);
         if (!fast && tick%52==0) Storm.sound(p,"hum",.23f);
@@ -192,8 +204,7 @@ final class Flight {
         }
         quarry.crater(at,aoe?8:3);
         flash(aoe?THUNDER:IMPACT,at,at);
-        w.playSound(null,at.x,at.y,at.z,Storm.sounds.get(aoe?"thunder":"impact"),
-            net.minecraft.sound.SoundCategory.PLAYERS,aoe?2.5f:1.3f,.92f+p.getRandom().nextFloat()*.15f);
+        Storm.soundAt(p,at,aoe?"thunder":"impact",aoe?2.5f:1.3f);
     }
     private void flash(int type,Vec3d a,Vec3d b) {
         var fx=new Net.Flash(type,p.getRandom().nextInt(),a,b);

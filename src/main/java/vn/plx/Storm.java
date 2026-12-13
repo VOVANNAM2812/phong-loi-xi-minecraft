@@ -43,12 +43,26 @@ public final class Storm implements ModInitializer {
             return TypedActionResult.success(stack,w.isClient);
         }
     };
+    private static int soundTick, voices;
     static void sound(ServerPlayerEntity p,String name,float volume) {
-        p.getWorld().playSound(null,p.getX(),p.getY(),p.getZ(),sounds.get(name),
+        soundAt(p,p.getPos(),name,volume);
+    }
+    static void soundAt(ServerPlayerEntity p,Vec3d at,String name,float volume) {
+        int tick=p.getServer().getTicks();
+        if (soundTick!=tick) {soundTick=tick; voices=0;}
+        if (voices++>=12) return;
+        p.getWorld().playSound(null,at.x,at.y,at.z,sounds.get(name),
             SoundCategory.PLAYERS,volume,.94f+p.getRandom().nextFloat()*.12f);
     }
     static void send(ServerPlayerEntity p,net.minecraft.network.packet.CustomPayload payload) {
         if (ServerPlayNetworking.canSend(p,payload.getId())) ServerPlayNetworking.send(p,payload);
+    }
+    private static final AttachmentType<Integer> NOTICE=AttachmentRegistry.create(id("notice"));
+    static boolean tickNotice(ServerPlayerEntity p) {
+        int now=p.getServer().getTicks();
+        if (now-p.getAttachedOrElse(NOTICE,-40)<40) return false;
+        p.setAttached(NOTICE,now);
+        return true;
     }
     static void forget(ServerPlayerEntity p) {
         var f=flights.remove(p);
@@ -67,9 +81,9 @@ public final class Storm implements ModInitializer {
         PayloadTypeRegistry.playS2C().register(Net.Flash.ID,Net.Flash.CODEC);
         ServerPlayNetworking.registerGlobalReceiver(Net.Intent.ID,(v,ctx)->{
             ServerPlayerEntity p=ctx.player();
-            if (Flight.allowed(p)) {
+            if (Flight.allowed(p) && ServerPlayNetworking.canSend(p,Net.Pose.ID)) {
                 flights.computeIfAbsent(p,Flight::new).input.accept(v.bits(),ctx.server().getTicks());
-            } else if (Controls.has(v.bits(),Controls.OPEN) && p.age%5==0)
+            } else if (Controls.has(v.bits(),Controls.OPEN) && tickNotice(p))
                 p.sendMessage(Text.translatable("plx.locked"),true);
         });
         ServerPlayConnectionEvents.DISCONNECT.register((handler,s)->forget(handler.player));
@@ -89,7 +103,7 @@ public final class Storm implements ModInitializer {
             for(int i=0;i<count;i++) {
                 var p=players.get(Math.floorMod(tick+i,count));
                 if (!Flight.allowed(p)) {if (flights.containsKey(p)) forget(p);continue;}
-                if (flights.containsKey(p) || p.hasAttached(POWER))
+                if (flights.containsKey(p) || !p.getAttachedOrElse(POWER,Reserve.FULL).equals(Reserve.FULL))
                     flights.computeIfAbsent(p,Flight::new).tick(tick,budget);
             }
         });

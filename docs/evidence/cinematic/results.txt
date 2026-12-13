@@ -1,0 +1,16 @@
+	- distanthorizons 2.4.5-b
+	- fabric-api 0.116.19+1.21.1
+	- iris 1.8.8+mc1.21.1
+	- phongloixi 0.1.0+1.21.1
+	- sodium 0.6.13+mc1.21.1
+[20:53:16] [Render thread/INFO] (Minecraft) OpenGL Renderer: NVIDIA GeForce RTX 2050/PCIe/SSE2
+[20:53:18] [Render thread/INFO] (Iris) Profile: HIGH (+0 options changed by user)
+[20:53:19] [Render thread/INFO] (Iris) Using shaderpack: ComplementaryReimagined_r5.10.1.zip
+[20:53:43] [Render thread/INFO] (LodRenderer) Renderer setup complete
+[20:53:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BODY tick=58 sample=Posture[heading=4.0776344E-15, lean=34.0, roll=-0.0]
+[20:54:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BODY tick=123 sample=Posture[heading=5.088892E-15, lean=84.99993, roll=7.6232965E-21]
+[20:54:05] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BODY tick=180 sample=Posture[heading=139.16008, lean=83.51485, roll=-13.407669]
+[20:54:07] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BODY tick=232 sample=Posture[heading=-15.0, lean=4.4553013, roll=-0.24478213]
+[20:54:08] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BODY tick=250 sample=Posture[heading=-15.0, lean=0.0, roll=0.0]
+[20:54:16] [Render thread/INFO] (Minecraft) [STDOUT]: PLX BODY tick=400 sample=Posture[heading=90.0, lean=84.09086, roll=-0.0]
+BUILD SUCCESSFUL in 1m 35s

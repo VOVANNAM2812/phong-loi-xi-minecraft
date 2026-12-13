@@ -1,0 +1,5 @@
+	- fabricloader 0.20.1
+	- minecraft 1.21.1
+	- phongloixi 0.1.0+1.21.1
+[21:00:43] [main/INFO] (Minecraft) You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
+BUILD SUCCESSFUL in 17s

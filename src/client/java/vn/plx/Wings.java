@@ -25,7 +25,13 @@ public final class Wings implements ClientModInitializer {
     private int last;
     static final class Animation {
         Net.Pose pose;
-        float prev,open,sweep,bank,cast,hover;
+        float prev,open,sweep,cast,hover;
+        Posture from,to;
+        Posture sample(float partial){
+            float t=Math.clamp(partial,0,1);
+            return new Posture(MathHelper.lerpAngleDegrees(t,from.heading(),to.heading()),
+                MathHelper.lerp(t,from.lean(),to.lean()),MathHelper.lerp(t,from.roll(),to.roll()));
+        }
         int age;
         final Deque<Vec3d> trail=new ArrayDeque<>();
         void update(AbstractClientPlayerEntity p) {
@@ -35,9 +41,10 @@ public final class Wings implements ClientModInitializer {
             sweep+=((pose.has(Net.FAST)?1f:(float)Math.min(.36,pose.motion().length()*.46))-sweep)*.27f;
             cast+=((pose.has(Net.CAST)?1:0)-cast)*.34f;
             hover+=((pose.has(Net.STILL)?1:0)-hover)*.22f;
-            bank+=(Math.clamp(MathHelper.wrapDegrees(p.getYaw()-p.prevYaw)*2,-26,26)-bank)*.22f;
+            from=to;
+            to=pose.has(Net.ACTIVE)?pose.body():Posture.upright(p.getYaw());
             if (pose.has(Net.FAST)) {
-                if (!trail.isEmpty() && trail.peekFirst().squaredDistanceTo(p.getPos())>36) trail.clear();
+                if (!trail.isEmpty() && trail.peekFirst().squaredDistanceTo(p.getPos())>100) trail.clear();
                 trail.addFirst(p.getPos());
             } else if (!trail.isEmpty()) trail.removeLast();
             if (trail.size()>Tuning.length) trail.removeLast();
@@ -53,6 +60,7 @@ public final class Wings implements ClientModInitializer {
         ClientPlayNetworking.registerGlobalReceiver(Net.Pose.ID,(pose,ctx)->{
             var a=states.computeIfAbsent(pose.player(),id->new Animation());
             a.age=0;a.pose=pose;
+            if (a.from==null) a.from=a.to=pose.body();
             var p=ctx.player();
             if (pose.player()==p.getId()) {
                 if (pose.has(Net.ACTIVE)) p.setAttached(Storm.TARGET,pose.at());
@@ -70,7 +78,10 @@ public final class Wings implements ClientModInitializer {
             impulse=Math.max(impulse,force*(float)Math.max(0,1-d/48));
         });
         ClientPlayConnectionEvents.DISCONNECT.register((handler,c)->reset());
-        ClientWorldEvents.AFTER_CLIENT_WORLD_CHANGE.register((c,w)->reset());
+        ClientWorldEvents.AFTER_CLIENT_WORLD_CHANGE.register((c,w)->{
+            reset();
+            if (c.player!=null) c.player.removeAttached(Storm.TARGET);
+        });
         ClientTickEvents.END_CLIENT_TICK.register(this::tick);
         LivingEntityFeatureRendererRegistrationCallback.EVENT.register((type,renderer,helper,ctx)->{
             if (renderer instanceof PlayerEntityRenderer r) helper.register(new Plumage(r));
@@ -100,6 +111,7 @@ public final class Wings implements ClientModInitializer {
             var a=e.getValue();
             if (c.world.getEntityById(e.getKey()) instanceof AbstractClientPlayerEntity player) a.update(player);
             else a.age++;
+            if (a.age>60 && c.player.getId()==e.getKey()) c.player.removeAttached(Storm.TARGET);
             return a.age>60 || (!a.pose.has(Net.ACTIVE) && a.open==0);
         });
         Effects.events.removeIf(e->e.dead());
@@ -124,4 +136,3 @@ public final class Wings implements ClientModInitializer {
         return a.isPressed()==b.isPressed()?0:a.isPressed()?left:right;
     }
 }
-

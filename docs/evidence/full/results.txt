@@ -1,0 +1,38 @@
+	- distanthorizons 2.4.5-b
+	- fabric-api 0.116.19+1.21.1
+	- iris 1.8.8+mc1.21.1
+	- phongloixi 0.1.0+1.21.1
+	- sodium 0.6.13+mc1.21.1
+[20:44:23] [Render thread/INFO] (Minecraft) OpenGL Renderer: NVIDIA GeForce RTX 2050/PCIe/SSE2
+[20:44:24] [Render thread/INFO] (Iris) Profile: MEDIUM (+0 options changed by user)
+[20:44:25] [Render thread/INFO] (Iris) Using shaderpack: ComplementaryReimagined_r5.10.1.zip
+[20:44:50] [Render thread/INFO] (LodRenderer) Renderer setup complete
+[20:44:51] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=18 location=(0.5, -54.346270382411404, 0.5) state=true FPS=24
+[20:44:52] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=30 location=(0.5, -54.346270382411404, 0.5) state=true FPS=24
+[20:44:52] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=44 location=(0.5, -54.346270382411404, 0.5) state=true FPS=49
+[20:44:53] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=52 location=(0.5, -54.346270382411404, 0.5) state=true FPS=49
+[20:44:54] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=68 location=(0.5, -54.346270382411404, 0.5) state=true FPS=56
+[20:44:54] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=73 location=(0.5, -54.346270382411404, 0.5) state=true FPS=56
+[20:44:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=98 location=(0.5, -54.346270382411404, 0.5) state=true FPS=54
+[20:44:56] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=113 location=(0.5, -54.346270382411404, 0.5) state=true FPS=7
+[20:44:57] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=133 location=(0.5, -54.346270382411404, 10.712733501439999) state=true FPS=59
+[20:44:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=140 location=(0.49304198372040725, -54.33724139754267, 27.722772685952016) state=true FPS=59
+[20:44:58] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=148 location=(0.5052352719866506, -54.32115514799924, 47.68899380766496) state=true FPS=57
+[20:44:59] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=171 location=(0.5064284987439518, -54.320411403943005, 66.12493881977109) state=true FPS=59
+[20:45:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=178 location=(0.5064284987439542, -54.320411403943005, 46.12493881977109) state=true FPS=59
+[20:45:00] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=190 location=(0.5064284987439542, -54.320411403943005, 46.12493881977109) state=true FPS=58
+[20:45:01] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=202 location=(0.5064284987439542, -54.320411403943005, 46.12493881977109) state=true FPS=58
+[20:45:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX QA tick=217 location=(0.5064284987439542, -54.78457077889845, 46.12493881977109) state=false FPS=60
+[20:45:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX PERF screen=1920x1080
+PLX PERF warmup seconds=120.04 frames=6999 fps=58.30 low1=19.63 p95=18.22 p99=21.35 tps=20.00 msptLast100=2.21 peakHeapMiB=1412 gcMs=2170 lanes=0 pos=(0.5, -40.0, 0.5)
+[20:47:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX PERF screen=1920x1080
+PLX PERF idle seconds=60.05 frames=3565 fps=59.37 low1=53.06 p95=18.02 p99=18.48 tps=20.00 msptLast100=2.40 peakHeapMiB=1403 gcMs=38 lanes=0 pos=(0.5, -40.0, 0.5)
+[20:48:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX PERF screen=1920x1080
+PLX PERF flight seconds=60.00 frames=3556 fps=59.26 low1=42.76 p95=18.04 p99=18.70 tps=20.00 msptLast100=2.26 peakHeapMiB=1421 gcMs=191 lanes=0 pos=(-65.46899789468836, -40.0, 2.2205723505099804)
+[20:49:02] [Render thread/INFO] (Minecraft) [STDOUT]: PLX PERF screen=1920x1080
+PLX PERF tunnel seconds=60.05 frames=3469 fps=57.77 low1=15.31 p95=18.34 p99=26.48 tps=20.00 msptLast100=4.20 peakHeapMiB=1463 gcMs=1724 lanes=16 pos=(78.50000000000826, -52.00000000000093, 239.7187499999956)
+[20:50:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX PERF screen=1920x1080
+PLX PERF aoe seconds=60.05 frames=3559 fps=59.27 low1=47.02 p95=18.01 p99=18.50 tps=20.00 msptLast100=2.52 peakHeapMiB=1209 gcMs=109 lanes=16 pos=(0.5000000000000113, -40.000000000000064, -27.512492050000102)
+[20:51:03] [Render thread/INFO] (Minecraft) [STDOUT]: PLX PERF screen=1920x1080
+PLX PERF newChunks seconds=60.04 frames=3517 fps=58.58 low1=24.39 p95=18.09 p99=22.30 tps=20.00 msptLast100=4.25 peakHeapMiB=1413 gcMs=917 lanes=16 pos=(0.5, -36.0, 2980.1874999999995)
+BUILD SUCCESSFUL in 8m 13s

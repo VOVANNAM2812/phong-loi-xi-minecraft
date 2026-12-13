@@ -20,3 +20,12 @@ git fetch origin, git diff origin/main...c25034a và git restore --source=c25034
 
 ## Mốc 03 sau c851e63
 java art/Atlas.java, python art/sounds.py, .\gradlew.bat build đều exit 0. Giảm gain 0.84 xuống 0.71 do peak giải mã >1, kiểm lại cả 10 file. .\gradlew.bat downloadAssets và .\gradlew.bat -Pqa runClient. Lần đầu Loom dùng run thay vì thư mục QA, không tạo world vì thiếu cờ. Sửa loom.runs.runDir rồi chạy lần lượt Fabric, Sodium, Iris chưa chọn shader với marker plx-test-only. Ba lần exit 0, ảnh và log trong docs/evidence. Tiếp tục shader, DH và đo.
+
+## Mốc 04 sau a0c5fd6
+.\gradlew.bat -Pqa runClient shader Medium exit 0. DH lần đầu dừng ở thông báo cập nhật, đóng client, tắt cập nhật riêng thư mục QA. Lượt đủ stack exit 0 sau 8m13, renderer DH khởi tạo, đo 120 + 5×60 giây, có cảnh báo uniform Iris và giật khi đào. Preset dựa file thật. Báo cáo và log trong TEST_REPORT và evidence/full. Phần tiếp theo bổ sung tư thế toàn thân và mở rộng test Survival.
+
+## Mốc 05 · tư thế, QA Survival
+Pose v2 gửi hướng, độ nghiêng và góc lăn. Tách resource mixin client để Loom chọn đúng client refmap. .\gradlew.bat -Pqa test runServer gặp lỗi compile vì decoder Flash đọc nhầm Posture, sửa và chạy lại. Sau đó test Survival báo locked player passed. javap TestContext$2 cho thấy mock trả isCreative luôn true. Dùng ServerPlayerEntity và EmbeddedChannel trong QA để chuyển mode thật. Chạy lại 8 unit + 2 GameTest đạt, exit 0. .\gradlew.bat -Pqa -Pfilm runClient ở 1280×720, High và DH 128 thành công. Đã xem ảnh nghiêng và lao. Chỉnh hệ số rẽ từ 3 lên 4,5 để thấy rõ hơn, thử lại ban ngày. Tiếp theo kiểm JAR và clean clone.
+
+## Mốc 05b · xác minh hình và kiểm thử cuối
+Sau khi mở ảnh thật thấy góc lăn sai trục, sửa thứ tự xoay. .\gradlew.bat -Pqa -Pfilm runClient exit 0, góc cua rõ, lean về 0. ffmpeg -framerate 20 -i take-%04d.png -an -c:v libx264 -threads 3 -crf 17 -pix_fmt yuv420p -movflags +faststart demo.mp4, giải mã lại đủ 655 frame. .\gradlew.bat -Pqa test runServer exit 0 (8+2 gồm codec), .\gradlew.bat clean build exit 0. .\gradlew.bat runServer dừng ở EULA, chưa chạy dedicated chơi mạng, không sửa eula.txt. Tiếp theo đóng gói từ clone sạch.
