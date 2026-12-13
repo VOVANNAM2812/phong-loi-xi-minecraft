@@ -8,6 +8,8 @@
 - `.\gradlew.bat -Pqa -Pfilm runClient` với Sodium, Iris, Complementary Medium và DH, thế giới thử mới. Mô phỏng giữ phím tăng tốc qua KeyBinding và nhấn Z ở tick 57, J ở tick 65. Mã Wings gửi điều khiển như lúc chơi. Tick 59 và 67 đều có fast=true và blink=true, tốc độ 2,483 và 2,499 block/tick, góc nghiêng 82,39° và 84,98°. Tọa độ Z tiếp tục tăng sau mỗi lần nhảy. Có mẫu lặp vì tốc độ cập nhật pose và khung hình khác nhau. Không thử phím vật lý qua lớp phủ hệ điều hành hoặc server hai máy.
 - `.\gradlew.bat clean build` thành công, 11 unit đạt, remapJar. Không đưa trình điều khiển QA vào bản phát hành.
 
+Bản 0.2.1 từ 561d642 có SHA-256 `ed6da19bd3bad6c51e8bab7b8eef158bbf8d9701a9bb639b1c9a5e1a17a5387d`, khớp JAR đã chép vào bản cài riêng trên Legacy Launcher. Chưa khởi chạy lại bản cài này. Đã sao lưu 0.2.0 bên ngoài mods.
+
 ## 0.2.0 · dịch chuyển, camera và năng lượng
 
 [Video 10,15 giây](evidence/blink/demo.mp4) · [Vòng điện](evidence/blink/front.png) · [Khi rời tâm](evidence/blink/side.png) · [Trích log client](evidence/blink/client.txt) · [JUnit, GameTest và remap](evidence/blink/tests.txt)

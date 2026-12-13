@@ -58,3 +58,7 @@ git push origin implementation/phong-loi-xi thành công. python tools/release.p
 Từ 4fba7c0, kiểm tra đường nhận phím và Flight.active. Bản cũ xóa vận tốc và yêu cầu xác nhận teleport trước khi tính bước tăng tốc. javap -c -p ServerPlayNetworkHandler cho thấy xác nhận có thể đưa người chơi về tọa độ trước bước bay. Khi đang boost, server đặt vị trí sau kiểm tra đường đi và gửi vị trí cuối qua pose_v3 của bộ điều khiển bay. Giữ phím chính và thêm J cho tổ hợp với boost. .\gradlew.bat -Pqa test runServer đạt 11 unit và 2 GameTest, gồm cả vận tốc sau blink, bước bay 20 block cộng chuyển động và phí 19. Tiếp theo thử đầu vào Z và J trong client QA.
 
 .\gradlew.bat -Pqa -Pfilm runClient exit 0. Ở tick 59 và 67 trò chơi nhận FAST và BLINKED cùng lúc, tốc độ 2,483 và 2,499. ffmpeg -framerate 20 -i take-%04d.png -an -c:v libx264 -threads 3 -crf 16 -pix_fmt yuv420p -movflags +faststart demo.mp4, giải mã đủ 56 khung. .\gradlew.bat clean build exit 0 với 11 unit. Tiếp theo đóng gói bản phát hành, đối chiếu hash và thay JAR của bản cài riêng khi game đã đóng.
+
+## 0.2.1 · bàn giao nguồn 561d642
+
+git push origin implementation/phong-loi-xi thành công cho mã nguồn. python tools/check_kit.py đạt 52/52. python tools/release.py xác minh 89 entry, hai refmap và 10 OGG. Kiểm 21 checksum trong dist và git index. Đã lưu JAR 0.2.0 trong backup-mods, chỉ có một JAR Phong Lôi Xí trong mods. Get-FileHash của bản 0.2.1 trùng dist. Không đổi profile, tùy chọn phím hay save. Còn kiểm phím vật lý với lớp phủ và hai client thật.
