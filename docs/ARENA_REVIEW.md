@@ -1,5 +1,10 @@
 # Review độc lập của Arena — 2026-12-13
 
+> **Lưu trữ lịch sử:** Review mô tả trạng thái tại commit 21a82d6; sau đó đã thêm
+> một primitive Java độc lập, chưa tích hợp Fabric. Xem PROGRESS.md và TEST_REPORT.md
+> để biết trạng thái hiện tại. Các ước lượng thị giác và nhận định tương thích là đề xuất,
+> không phải phép đo hay kết quả xác minh stack.
+
 > **Trạng thái đã xác minh:** repo hiện chỉ là **kit** (tài liệu, prompt, ảnh tham chiếu,
 > script trích ảnh). Chưa có mã Java, Gradle project, `fabric.mod.json`, model/texture/audio,
 > `docs/VERSION_DECISION.md` hay `config/stack.lock.json`. Tài liệu này là review của kit và
