@@ -9,7 +9,7 @@ Mod cánh lông và sét cho Minecraft Java. Mở Ấn trong Survival hoặc dù
 - [Phiên bản và nguồn](docs/VERSION_DECISION.md) · [Khóa phụ thuộc](config/stack.lock.json) · [Mã tạo tài nguyên](art/README.md)
 - [Yêu cầu](docs/REQUIREMENTS.vi.md) · [Bản đồ ảnh](docs/VISUAL_REFERENCE.vi.md) · [Tiến độ](docs/PROGRESS.md)
 
-[Xem video thử 32,75 giây](docs/evidence/flight/demo.mp4)
+[Đối chiếu tư thế](docs/POSE_REVIEW.vi.md) · [Xem video thử 32,75 giây](docs/evidence/flight/demo.mp4)
 
 ![Nghiêng thân khi lao](docs/evidence/flight/take-0343.png)
 

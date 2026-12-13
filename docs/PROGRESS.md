@@ -29,3 +29,7 @@ Pose v2 gửi hướng, độ nghiêng và góc lăn. Tách resource mixin clien
 
 ## Mốc 05b · xác minh hình và kiểm thử cuối
 Sau khi mở ảnh thật thấy góc lăn sai trục, sửa thứ tự xoay. .\gradlew.bat -Pqa -Pfilm runClient exit 0, góc cua rõ, lean về 0. ffmpeg -framerate 20 -i take-%04d.png -an -c:v libx264 -threads 3 -crf 17 -pix_fmt yuv420p -movflags +faststart demo.mp4, giải mã lại đủ 655 frame. .\gradlew.bat -Pqa test runServer exit 0 (8+2 gồm codec), .\gradlew.bat clean build exit 0. .\gradlew.bat runServer dừng ở EULA, chưa chạy dedicated chơi mạng, không sửa eula.txt. Tiếp theo đóng gói từ clone sạch.
+
+## Mốc 06 · bàn giao nguồn f943447
+git clone --single-branch --branch implementation/phong-loi-xi https://github.com/VOVANNAM2812/phong-loi-xi-minecraft.git vào thư mục tạm trống. git status -sb sạch. .\gradlew.bat clean build exit 0 sau 1m16 (dùng cache Gradle máy). python tools/release.py exit 0, 84 entry, hai refmap, 10 âm thanh, đúng JAR remap. Get-FileHash hai bản trùng 8efd5b4d995560ad503bff684d3a72c248fb2f158daec33f918041f5e5625b1e. Đóng gói dist từ clone. python tools/check_kit.py đạt 52/52.
+Còn kiểm thử dedicated sau khi chủ server chấp nhận EULA, hai client thật và các ca PARTIAL trong TEST_REPORT. Không sửa main, PR #1 hoặc profile Minecraft. Các mốc đã push trên implementation/phong-loi-xi gồm 4dbef5e, bfaed81, c851e63, a0c5fd6 và f943447. Commit kế tiếp thêm dist và bằng chứng đối chiếu.

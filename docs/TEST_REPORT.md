@@ -47,3 +47,7 @@ VRAM mẫu cao nhất toàn GPU 939 MiB. Lao qua đá và đến vùng xa có gi
 | G4 | PARTIAL. Có phép đo thế giới phẳng trước pose_v2. Chưa đo lại 7 phút ở bản cuối hoặc trong world tự nhiên. |
 
 Đã chạy lại .\gradlew.bat -Pqa test runServer sau bổ sung kiểm vòng mã hóa/giải mã Net.Pose với hướng, nghiêng thân và lăn. 8 unit + 2 GameTest đạt. Đây là test packet, không đại diện kết nối giữa hai máy.
+
+## Build cuối và phát hành
+
+Từ clone GitHub sạch tại f94344735f1a482b21d57351525596c27ec54f13, dùng Gradle cache sẵn trên máy, .\gradlew.bat clean build exit 0 trong 1 phút 16 giây, [8 unit test và remapJar](evidence/clone-build.txt). python tools/release.py xác nhận 84 entry, class intermediary, 2 refmap, tài nguyên, không có lớp Showcase hay GameTest. JAR và bản build ở workspace trùng SHA-256 `8efd5b4d995560ad503bff684d3a72c248fb2f158daec33f918041f5e5625b1e`. Client quay bằng source set QA của Loom. Chưa thử file phát hành trên launcher thông thường. [Bảng đối chiếu hình](POSE_REVIEW.vi.md) · [Danh sách checksum](../dist/SHA256SUMS.txt).

@@ -1,0 +1,2 @@
+renderDistance:12
+simulationDistance:8
