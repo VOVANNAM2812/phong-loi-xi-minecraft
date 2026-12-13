@@ -23,3 +23,6 @@ asking the owner to make design choices already delegated to the agent.
 
 Append each milestone's command, result, commit and next action below. Keep blockers
 separate from completed results and preserve NOT RUN test statuses until actually run.
+
+## 13/12/2026 · G0 nghiên cứu
+git status -sb, git remote -v, git ls-remote --heads origin xác nhận main 8e416e2. git switch -c implementation/phong-loi-xi. Đọc 41 dòng metadata, mở essential, 10 ảnh chính và 3 sequence. python run/research.py và python run/lock.py (script tạm, GET mô tả trong VERSION_DECISION) lấy metadata và kiểm hash file. java -version qua Temurin 21.0.13.1 độc lập. nvidia-smi báo 4 GiB, RAM khả dụng lúc kiểm tra dưới 1 GiB. Tiếp theo build nền, chưa chạy game.
