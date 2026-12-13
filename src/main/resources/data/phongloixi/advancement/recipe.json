@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lightning_rod"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "phongloixi:seal"
+    ]
+  }
+}

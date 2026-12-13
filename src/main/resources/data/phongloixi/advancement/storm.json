@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "phongloixi:seal"
+    },
+    "title": {
+      "translate": "plx.title"
+    },
+    "description": {
+      "translate": "plx.desc"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "frame": "goal"
+  },
+  "criteria": {
+    "seal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "phongloixi:seal"
+          }
+        ]
+      }
+    }
+  }
+}

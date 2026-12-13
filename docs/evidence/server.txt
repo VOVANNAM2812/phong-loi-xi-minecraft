@@ -1,0 +1,10 @@
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+[20:34:51] [Server thread/INFO] (Minecraft) ========= 1 GAME TESTS COMPLETE IN 3.067 s ======================
+[20:34:51] [Server thread/INFO] (Minecraft) All 1 required tests passed :)
+[20:34:52] [Server thread/INFO] (Minecraft) Game test server shutting down
+BUILD SUCCESSFUL in 34s

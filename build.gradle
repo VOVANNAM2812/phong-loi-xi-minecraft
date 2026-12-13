@@ -40,3 +40,33 @@ processResources {
     filesMatching('fabric.mod.json') { expand version: project.version }
 }
 jar { from('LICENSE') { rename { 'LICENSE_phongloixi' } } }
+
+// Test classes and entrypoints are absent from normal builds.
+if (providers.gradleProperty('qa').isPresent()) {
+    sourceSets.main.java.srcDir 'src/qa/java'
+    sourceSets.client.java.srcDir 'src/qa/client'
+    processResources {
+        inputs.property 'qa', true
+        doLast {
+            def dest = file("$destinationDir/fabric.mod.json")
+            def meta = new groovy.json.JsonSlurper().parse(dest)
+            meta.entrypoints['fabric-gametest'] = ['vn.plx.TunnelTest']
+            if (file('src/qa/client/vn/plx/Showcase.java').exists()) {
+                meta.entrypoints.client.add('vn.plx.Showcase')
+            }
+            dest.text = groovy.json.JsonOutput.toJson(meta)
+        }
+    }
+    tasks.named('runServer') {
+        jvmArgs '-Dfabric-api.gametest', '-XX:ActiveProcessorCount=2', '-XX:+UseSerialGC'
+        maxHeapSize = '512m'
+        workingDir = file("run/qa-server")
+        doFirst { workingDir.mkdirs() }
+    }
+    tasks.named('runClient') {
+        jvmArgs '-XX:ActiveProcessorCount=3', '-XX:+UseSerialGC'
+        maxHeapSize = '1400m'
+        workingDir = file('run/qa-client')
+        doFirst { workingDir.mkdirs() }
+    }
+}

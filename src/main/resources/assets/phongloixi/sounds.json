@@ -1,0 +1,92 @@
+{
+  "deploy": {
+    "subtitle": "plx.sound.deploy",
+    "sounds": [
+      {
+        "name": "phongloixi:deploy",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "retract": {
+    "subtitle": "plx.sound.retract",
+    "sounds": [
+      {
+        "name": "phongloixi:retract",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "hum": {
+    "subtitle": "plx.sound.hum",
+    "sounds": [
+      {
+        "name": "phongloixi:hum",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "wind": {
+    "subtitle": "plx.sound.wind",
+    "sounds": [
+      {
+        "name": "phongloixi:wind",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "blink": {
+    "subtitle": "plx.sound.blink",
+    "sounds": [
+      {
+        "name": "phongloixi:blink",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "shot": {
+    "subtitle": "plx.sound.shot",
+    "sounds": [
+      {
+        "name": "phongloixi:shot",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "impact": {
+    "subtitle": "plx.sound.impact",
+    "sounds": [
+      {
+        "name": "phongloixi:impact",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "thunder": {
+    "subtitle": "plx.sound.thunder",
+    "sounds": [
+      {
+        "name": "phongloixi:thunder",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "debris": {
+    "subtitle": "plx.sound.debris",
+    "sounds": [
+      {
+        "name": "phongloixi:debris",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "charge": {
+    "subtitle": "plx.sound.charge",
+    "sounds": [
+      {
+        "name": "phongloixi:charge",
+        "attenuation_distance": 20
+      }
+    ]
+  }
+}
