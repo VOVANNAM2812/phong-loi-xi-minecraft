@@ -43,6 +43,16 @@ class MechanicsTest {
         assertNotNull(v.spend(CHARGE,true));
         assertNull(v.spend(12345,true));
     }
+    @Test void boostStaysHeldBetweenBlinkPresses() {
+        var keys=new Controls();
+        assertTrue(keys.accept(BOOST|FORWARD,10));
+        assertTrue(keys.accept(BOOST|FORWARD|BLINK,11));
+        assertTrue(keys.accept(BOOST|FORWARD,11));
+        assertEquals(BOOST|FORWARD|BLINK,keys.sample(11));
+        assertEquals(BOOST|FORWARD,keys.sample(12));
+        assertTrue(keys.accept(BOOST|FORWARD|BLINK,15));
+        assertEquals(BOOST|FORWARD|BLINK,keys.sample(15));
+    }
     @Test void malformedPacketsFloodAndStaleInput() {
         var c=new Controls();
         assertFalse(c.accept(1<<13,0));

@@ -108,8 +108,14 @@ final class Flight {
                 flash(RIFT,p.getPos().add(0,1,0),target.add(0,1,0));
                 Storm.sound(p,"blink",.8f);
                 quarry.cancelTunnel();
-                p.requestTeleport(target.x,target.y,target.z);
-                velocity=Vec3d.ZERO; cast=6;
+                if (!hover && has(keys,BOOST)) {
+                    // The validated jump and this tick's boost step share one authoritative pose.
+                    // A vanilla teleport acknowledgement would rewind the player to the pre-step target.
+                    p.setPosition(target);
+                } else {
+                    p.requestTeleport(target.x,target.y,target.z);
+                }
+                cast=6;
             }
         }
         if (has(keys,SHOT) && bolts.size()<3 && pay(SHOT)) {
@@ -136,6 +142,7 @@ final class Flight {
 
         int forward=axis(keys,FORWARD,BACK), side=axis(keys,LEFT,RIGHT),up=axis(keys,UP,DOWN);
         fast=!hover && has(keys,BOOST) && pay(BOOST);
+        if (blinked && !fast) velocity=Vec3d.ZERO;
         if (fast && forward==0 && side==0 && up==0) forward=1;
         Vec3d wish=look.multiply(forward).add(Vec3d.fromPolar(0,p.getYaw()-90).multiply(side)).add(0,up,0);
         Vec3d desired=wish.normalize().multiply(fast?2.5:.78);

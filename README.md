@@ -9,9 +9,9 @@ Mod cánh lông và sét cho Minecraft Java. Mở Ấn trong Survival hoặc dù
 - [Phiên bản và nguồn](docs/VERSION_DECISION.md) · [Khóa phụ thuộc](config/stack.lock.json) · [Mã tạo tài nguyên](art/README.md)
 - [Yêu cầu](docs/REQUIREMENTS.vi.md) · [Bản đồ ảnh](docs/VISUAL_REFERENCE.vi.md) · [Tiến độ](docs/PROGRESS.md)
 
-## Bản 0.2.0
+## Bản 0.2.1
 
-Nhấn **R** để dịch chuyển. Vòng điện xoáy giữ nguyên vị trí trong khoảng 3 giây. Có thể dùng lại sau 0,2 giây ở 20 TPS. Thanh 2.400 điểm đủ cho 2 phút boost thông thường hoặc 30 giây nếu phá được khối ở mọi tick. Bay thường và hover miễn phí. Camera lùi và góc nhìn mở rộng khi boost hoặc blink. Nhấn **K** để chỉnh cường độ.
+Giữ **Alt trái**, nhấn **J** hoặc phím dịch chuyển của bạn để nhảy mà vẫn giữ đà boost. Phím dịch chuyển mặc định là **R**. Vòng điện xoáy giữ nguyên vị trí trong khoảng 3 giây. Có thể dùng lại sau 0,2 giây ở 20 TPS. Thanh 2.400 điểm đủ cho 2 phút boost thông thường hoặc 30 giây nếu phá được khối ở mọi tick. Bay thường và hover miễn phí. Camera lùi và góc nhìn mở rộng khi boost hoặc blink. Nhấn **K** để chỉnh cường độ.
 
 [Xem cảnh dịch chuyển trong game](docs/evidence/blink/demo.mp4) · [Ảnh nhìn từ sau lưng](docs/evidence/blink/front.png)
 

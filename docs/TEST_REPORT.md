@@ -1,5 +1,13 @@
 # Kiểm thử ngày 13/12/2026
 
+## 0.2.1 · boost kết hợp dịch chuyển
+
+[Video thử 2,8 giây](evidence/combo/demo.mp4) · [Log client, GameTest và build](evidence/combo/log.txt)
+
+- `.\gradlew.bat -Pqa test runServer` đạt 11 unit và 2 GameTest. Một bài kiểm tra gửi trạng thái giữ boost với hai lần bấm blink. Trong Survival, test trực tiếp chuyển động của Flight sau 10 tick boost. Vận tốc sau blink còn trên 2,4 block/tick, quãng đường tăng 20 block cộng bước bay, mất 19 năng lượng. Cả hai cờ FAST và BLINKED cùng bật.
+- `.\gradlew.bat -Pqa -Pfilm runClient` với Sodium, Iris, Complementary Medium và DH, thế giới thử mới. Mô phỏng giữ phím tăng tốc qua KeyBinding và nhấn Z ở tick 57, J ở tick 65. Mã Wings gửi điều khiển như lúc chơi. Tick 59 và 67 đều có fast=true và blink=true, tốc độ 2,483 và 2,499 block/tick, góc nghiêng 82,39° và 84,98°. Tọa độ Z tiếp tục tăng sau mỗi lần nhảy. Có mẫu lặp vì tốc độ cập nhật pose và khung hình khác nhau. Không thử phím vật lý qua lớp phủ hệ điều hành hoặc server hai máy.
+- `.\gradlew.bat clean build` thành công, 11 unit đạt, remapJar. Không đưa trình điều khiển QA vào bản phát hành.
+
 ## 0.2.0 · dịch chuyển, camera và năng lượng
 
 [Video 10,15 giây](evidence/blink/demo.mp4) · [Vòng điện](evidence/blink/front.png) · [Khi rời tâm](evidence/blink/side.png) · [Trích log client](evidence/blink/client.txt) · [JUnit, GameTest và remap](evidence/blink/tests.txt)

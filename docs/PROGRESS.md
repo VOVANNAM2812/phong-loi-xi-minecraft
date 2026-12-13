@@ -52,3 +52,9 @@ Hai lượt vẽ giữ vành điện nổi khi bật mây. Đã thử .\gradlew.
 ## 0.2.0 · bàn giao nguồn 82bce12
 
 git push origin implementation/phong-loi-xi thành công. python tools/release.py xác minh 89 entry, hai refmap, atlas, 10 OGG và loại lớp QA. Kiểm SHA-256 của 21 tệp dist trên đĩa và git index. JAR 73a0a553e963cda52f5182d9224092498be201fd626b15640613ba89687682f5 khớp bản cài riêng trên Legacy Launcher. Đã cất 0.1.0 trong backup-mods, giữ nguyên shader, cấu hình và save. Chưa chạy lại Legacy với JAR mới, chưa kiểm hai client và các giới hạn trong TEST_REPORT.md. Khi thử bản này qua mạng cần cập nhật cả hai phía.
+
+## 0.2.1 · giữ đà khi boost và dịch chuyển
+
+Từ 4fba7c0, kiểm tra đường nhận phím và Flight.active. Bản cũ xóa vận tốc và yêu cầu xác nhận teleport trước khi tính bước tăng tốc. javap -c -p ServerPlayNetworkHandler cho thấy xác nhận có thể đưa người chơi về tọa độ trước bước bay. Khi đang boost, server đặt vị trí sau kiểm tra đường đi và gửi vị trí cuối qua pose_v3 của bộ điều khiển bay. Giữ phím chính và thêm J cho tổ hợp với boost. .\gradlew.bat -Pqa test runServer đạt 11 unit và 2 GameTest, gồm cả vận tốc sau blink, bước bay 20 block cộng chuyển động và phí 19. Tiếp theo thử đầu vào Z và J trong client QA.
+
+.\gradlew.bat -Pqa -Pfilm runClient exit 0. Ở tick 59 và 67 trò chơi nhận FAST và BLINKED cùng lúc, tốc độ 2,483 và 2,499. ffmpeg -framerate 20 -i take-%04d.png -an -c:v libx264 -threads 3 -crf 16 -pix_fmt yuv420p -movflags +faststart demo.mp4, giải mã đủ 56 khung. .\gradlew.bat clean build exit 0 với 11 unit. Tiếp theo đóng gói bản phát hành, đối chiếu hash và thay JAR của bản cài riêng khi game đã đóng.

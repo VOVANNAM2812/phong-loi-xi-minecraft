@@ -1,0 +1,99 @@
+.\gradlew.bat -Pqa test runServer
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > drillingCostsFourTimesBoost() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > migrateAndRecharge() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > boostStaysHeldBetweenBlinkPresses() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+PostureTest > tiltTracksSpeedAndAltitudeWithoutSnapping() PASSED
+PostureTest > turnDirectionAndWrap() PASSED
+- fabric-api 0.116.19+1.21.1
+- phongloixi 0.2.1+1.21.1
+[21:55:50] [Server thread/INFO] (Minecraft) All 2 required tests passed :)
+BUILD SUCCESSFUL in 29s
+
+.\gradlew.bat -Pqa -Pfilm runClient
+- distanthorizons 2.4.5-b
+- fabric-api 0.116.19+1.21.1
+- iris 1.8.8+mc1.21.1
+- phongloixi 0.2.1+1.21.1
+- sodium 0.6.13+mc1.21.1
+[21:56:34] [Render thread/INFO] (Minecraft) OpenGL Renderer: NVIDIA GeForce RTX 2050/PCIe/SSE2
+[21:56:36] [Render thread/INFO] (Iris) Profile: MEDIUM (+0 options changed by user)
+[21:56:37] [Render thread/INFO] (Iris) Using shaderpack: ComplementaryReimagined_r5.10.1.zip
+[21:56:51] [Render thread/INFO] (LodRenderer) Renderer setup complete
+PLX COMBO tick=40 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=41 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=42 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=43 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=44 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=45 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=46 fast=false blink=false z=0.500 speed=0.000 lean=0.00 energy=2400
+PLX COMBO tick=47 fast=true blink=false z=1.300 speed=0.800 lean=11.07 energy=2399
+PLX COMBO tick=48 fast=true blink=false z=2.644 speed=1.344 lean=23.76 energy=2398
+PLX COMBO tick=49 fast=true blink=false z=4.358 speed=1.714 lean=35.90 energy=2397
+PLX COMBO tick=50 fast=true blink=false z=6.323 speed=1.965 lean=46.54 energy=2396
+PLX COMBO tick=51 fast=true blink=false z=8.460 speed=2.137 lean=55.40 energy=2395
+PLX COMBO tick=52 fast=true blink=false z=10.713 speed=2.253 lean=62.52 energy=2394
+PLX COMBO tick=53 fast=true blink=false z=13.045 speed=2.332 lean=68.12 energy=2393
+PLX COMBO tick=54 fast=true blink=false z=15.430 speed=2.386 lean=72.44 energy=2392
+PLX COMBO tick=55 fast=true blink=false z=15.430 speed=2.386 lean=72.44 energy=2392
+PLX COMBO tick=56 fast=true blink=false z=17.853 speed=2.422 lean=75.72 energy=2391
+PLX COMBO tick=57 fast=true blink=false z=20.300 speed=2.447 lean=78.19 energy=2390
+PLX COMBO tick=58 fast=true blink=false z=25.239 speed=2.476 lean=81.39 energy=2388
+PLX COMBO tick=59 fast=true blink=true z=47.723 speed=2.483 lean=82.39 energy=2369
+PLX COMBO tick=60 fast=true blink=true z=47.723 speed=2.483 lean=82.39 energy=2369
+PLX COMBO tick=61 fast=true blink=false z=50.212 speed=2.489 lean=83.11 energy=2368
+PLX COMBO tick=62 fast=true blink=false z=52.704 speed=2.492 lean=83.65 energy=2367
+PLX COMBO tick=63 fast=true blink=false z=55.199 speed=2.495 lean=84.03 energy=2366
+PLX COMBO tick=64 fast=true blink=false z=57.695 speed=2.496 lean=84.31 energy=2365
+PLX COMBO tick=65 fast=true blink=false z=62.691 speed=2.498 lean=84.65 energy=2363
+PLX COMBO tick=66 fast=true blink=false z=62.691 speed=2.498 lean=84.65 energy=2363
+PLX COMBO tick=67 fast=true blink=true z=87.689 speed=2.499 lean=84.98 energy=2343
+PLX COMBO tick=68 fast=true blink=true z=87.689 speed=2.499 lean=84.98 energy=2343
+PLX COMBO tick=69 fast=true blink=false z=90.189 speed=2.499 lean=84.98 energy=2342
+PLX COMBO tick=70 fast=true blink=false z=95.188 speed=2.500 lean=84.99 energy=2340
+PLX COMBO tick=71 fast=true blink=false z=95.188 speed=2.500 lean=84.99 energy=2340
+PLX COMBO tick=72 fast=true blink=false z=97.688 speed=2.500 lean=85.00 energy=2339
+PLX COMBO tick=73 fast=true blink=false z=102.688 speed=2.500 lean=85.00 energy=2337
+PLX COMBO tick=74 fast=true blink=false z=102.688 speed=2.500 lean=85.00 energy=2337
+PLX COMBO tick=75 fast=true blink=false z=105.188 speed=2.500 lean=85.00 energy=2336
+PLX COMBO tick=76 fast=true blink=false z=107.688 speed=2.500 lean=85.00 energy=2335
+PLX COMBO tick=77 fast=true blink=false z=110.188 speed=2.500 lean=85.00 energy=2334
+PLX COMBO tick=78 fast=false blink=false z=111.638 speed=1.450 lean=75.04 energy=2334
+PLX COMBO tick=79 fast=false blink=false z=112.479 speed=0.841 lean=62.48 energy=2336
+PLX COMBO tick=80 fast=false blink=false z=112.966 speed=0.488 lean=49.29 energy=2338
+PLX COMBO tick=81 fast=false blink=false z=113.249 speed=0.283 lean=37.47 energy=2340
+PLX COMBO tick=82 fast=false blink=false z=113.413 speed=0.164 lean=27.77 energy=2342
+PLX COMBO tick=83 fast=false blink=false z=113.564 speed=0.055 lean=14.51 energy=2346
+PLX COMBO tick=84 fast=false blink=false z=113.596 speed=0.032 lean=9.87 energy=2348
+PLX COMBO tick=85 fast=false blink=false z=113.614 speed=0.019 lean=6.71 energy=2350
+PLX COMBO tick=86 fast=false blink=false z=113.614 speed=0.019 lean=6.71 energy=2350
+PLX COMBO tick=87 fast=false blink=false z=113.625 speed=0.000 lean=3.10 energy=2354
+PLX COMBO tick=88 fast=false blink=false z=113.625 speed=0.000 lean=2.11 energy=2356
+PLX COMBO tick=89 fast=false blink=false z=113.625 speed=0.000 lean=1.43 energy=2358
+PLX COMBO tick=90 fast=false blink=false z=113.625 speed=0.000 lean=0.98 energy=2360
+PLX COMBO tick=91 fast=false blink=false z=113.625 speed=0.000 lean=0.66 energy=2362
+PLX COMBO tick=92 fast=false blink=false z=113.625 speed=0.000 lean=0.45 energy=2364
+PLX COMBO tick=93 fast=false blink=false z=113.625 speed=0.000 lean=0.31 energy=2366
+PLX COMBO tick=94 fast=false blink=false z=113.625 speed=0.000 lean=0.21 energy=2368
+PLX COMBO tick=95 fast=false blink=false z=113.625 speed=0.000 lean=0.00 energy=2370
+BUILD SUCCESSFUL in 56s
+
+.\gradlew.bat clean build
+MechanicsTest > dedupAndBackpressure() PASSED
+MechanicsTest > drillingCostsFourTimesBoost() PASSED
+MechanicsTest > malformedPacketsFloodAndStaleInput() PASSED
+MechanicsTest > migrateAndRecharge() PASSED
+MechanicsTest > cooldownAndPersistence() PASSED
+MechanicsTest > sweepCoversDiagonalAndCaps() PASSED
+MechanicsTest > boostStaysHeldBetweenBlinkPresses() PASSED
+MechanicsTest > arenaRegression() PASSED
+MechanicsTest > finitePower() PASSED
+PostureTest > tiltTracksSpeedAndAltitudeWithoutSnapping() PASSED
+PostureTest > turnDirectionAndWrap() PASSED
+> Task :remapJar
+BUILD SUCCESSFUL in 8s

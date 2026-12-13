@@ -25,3 +25,7 @@ Thêm dần đúng JAR Sodium, Iris và DH vào run/qa-client/mods. Loader, API 
 Tạo file trống run/qa-client/plx-blink bên cạnh plx-test-only. Dùng .\gradlew.bat -Pqa -Pfilm runClient, không cần marker plx-film. Kịch bản tạo map mới, chuyển sang Survival, dùng Ấn, mở cánh và gửi lệnh dịch chuyển đơn, bay lệch khỏi vòng, dịch chuyển liên tiếp và tăng tốc qua đá. Ghi log PLX BLINK từ tick client 43 đến 185. age là số tick client của mỗi vòng còn sống, z và energy lấy theo gói pose_v3 gần nhất. Nhịp client nhận phản hồi có thể khác nhịp server xử lý phím. Dùng test cooldownAndPersistence để kiểm đúng mốc 4 tick của server.
 
 PLX CAMERA lấy một mẫu cho mỗi tick có khung hình từ 40 đến 242. Đo khoảng cách giữa camera và vị trí mắt nội suy tại cùng tickDelta, góc dọc bằng 2 × atan(1/m11) theo ma trận chiếu. Chuyển ngôi thứ nhất tại tick 186, blink 191, boost 213–227. Khi chụp nhiều ảnh liên tiếp có thể thiếu mẫu ở các tick không render.
+
+## 0.2.1 · kiểm tra Alt và dịch chuyển cùng lúc
+
+Tạo thêm marker trống `run/qa-client/plx-combo` bên cạnh plx-test-only và plx-blink, lưu riêng thư mục screenshots cũ. Chạy `.\gradlew.bat -Pqa -Pfilm runClient`. Kịch bản dùng cùng phần mở khóa nhưng không tạo tường. Gán tạm Z cho blink trong bộ nhớ của client thử, giữ boost từ tick 45 đến 74, nhấn Z ở tick 57 và J ở tick 65, khôi phục phím ở tick 84. Kiểm PLX COMBO có hai lần vị trí nhảy xa, fast và blink cùng bật, vận tốc vẫn trên 2,4. Marker chỉ dùng cho client QA.

@@ -60,6 +60,20 @@ public class SurvivalTest implements FabricGameTest {
             ctx.assertTrue(pose.equals(Net.Pose.CODEC.decode(packet)) && !packet.isReadable(),"observer pose codec");
         } finally {packet.release();}
         flight.stop();
+        // A clear lane over the test structure, using the same Survival player.
+        p.setPosition(ctx.getAbsolutePos(new BlockPos(1,32,1)).toCenterPos());
+        p.setAttached(Storm.POWER,Reserve.FULL);
+        var dash=new Flight(p);
+        for(int i=0;i<10;i++) dash.active(Controls.BOOST,i,new Quarry.Budget(4096,192,2500000));
+        double speed=dash.pose().motion().z;
+        var start=p.getPos();
+        int costBefore=dash.pose().energy();
+        dash.active(Controls.BOOST|Controls.BLINK,10,new Quarry.Budget(4096,192,2500000));
+        ctx.assertTrue(dash.pose().has(Net.BLINKED) && dash.pose().has(Net.FAST),"combo flags");
+        ctx.assertTrue(speed>2.4 && dash.pose().motion().z>=speed,"blink lost boost momentum");
+        ctx.assertTrue(Math.abs(p.getZ()-start.z-20-dash.pose().motion().z)<.001,"jump and boost step");
+        ctx.assertTrue(dash.pose().energy()==costBefore-19,"combo cost");
+        dash.stop();
         ctx.complete();
     }
 }

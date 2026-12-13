@@ -10,6 +10,8 @@ import net.minecraft.block.Blocks;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.screen.TitleScreen;
 import net.minecraft.client.option.Perspective;
+import net.minecraft.client.option.KeyBinding;
+import net.minecraft.client.util.InputUtil;
 import net.minecraft.client.util.ScreenshotRecorder;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.resource.DataConfiguration;
@@ -153,6 +155,33 @@ public final class Showcase implements ClientModInitializer {
         if(t==466) c.scheduleStop();
     }
 
+    private final boolean combo=new File("plx-combo").isFile();
+    private InputUtil.Key oldBlink;
+    private void comboSequence(MinecraftClient c) {
+        if(tick==12) ClientPlayNetworking.send(new Net.Intent(Controls.OPEN));
+        if(tick==25) {
+            oldBlink=InputUtil.fromTranslationKey(Wings.keys[3].getBoundKeyTranslationKey());
+            Wings.keys[3].setBoundKey(InputUtil.fromTranslationKey("key.keyboard.z"));
+            KeyBinding.updateKeysByCode();
+        }
+        // Drive Minecraft's bindings, leaving all intent assembly and sending to Wings.
+        Wings.keys[2].setPressed(tick>=45 && tick<75);
+        if(tick==57) KeyBinding.onKeyPressed(InputUtil.fromTranslationKey("key.keyboard.z"));
+        if(tick==65) KeyBinding.onKeyPressed(InputUtil.fromTranslationKey("key.keyboard.j"));
+        if(tick==84) {
+            Wings.keys[3].setBoundKey(oldBlink);
+            KeyBinding.updateKeysByCode();
+        }
+        var a=Wings.states.get(c.player.getId());
+        if(tick>=40 && tick<=95 && a!=null) {
+            var p=a.pose;
+            System.out.printf(Locale.ROOT,"PLX COMBO tick=%d fast=%b blink=%b z=%.3f speed=%.3f lean=%.2f energy=%d%n",
+                tick,p.has(Net.FAST),p.has(Net.BLINKED),p.at().z,p.motion().length(),p.body().lean(),p.energy());
+            capture(c);
+        }
+        if(tick==120) c.scheduleStop();
+    }
+
     private int lastView;
     private final boolean blinkTest=new File("plx-blink").isFile();
     private void blinkSequence(MinecraftClient c) {
@@ -169,6 +198,7 @@ public final class Showcase implements ClientModInitializer {
             p.setStackInHand(net.minecraft.util.Hand.MAIN_HAND,new net.minecraft.item.ItemStack(Storm.SEAL));
             Storm.SEAL.use(w,p,net.minecraft.util.Hand.MAIN_HAND);
         });
+        if(combo) {comboSequence(c);return;}
         if (tick==25) server.execute(()->{
             var w=server.getOverworld();
             for(int x=-6;x<=6;x++) for(int y=-60;y<=-41;y++) for(int z=96;z<=107;z++)

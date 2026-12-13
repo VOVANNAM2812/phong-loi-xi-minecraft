@@ -18,7 +18,7 @@ import static vn.plx.Controls.*;
 
 public final class Wings implements ClientModInitializer {
     static final Map<Integer,Animation> states=new HashMap<>();
-    static final KeyBinding[] keys=new KeyBinding[8];
+    static final KeyBinding[] keys=new KeyBinding[9];
     public static int clock;
     public static double shake(){return impulse*Tuning.shake;}
     static float impulse;
@@ -52,9 +52,9 @@ public final class Wings implements ClientModInitializer {
     }
     public void onInitializeClient(){
         Tuning.read();
-        String[] names={"open","hover","boost","blink","shot","charge","dig","options"};
+        String[] names={"open","hover","boost","blink","shot","charge","dig","options","boost_blink"};
         int[] defaults={GLFW.GLFW_KEY_V,GLFW.GLFW_KEY_H,GLFW.GLFW_KEY_LEFT_ALT,GLFW.GLFW_KEY_R,
-            GLFW.GLFW_KEY_G,GLFW.GLFW_KEY_C,GLFW.GLFW_KEY_B,GLFW.GLFW_KEY_K};
+            GLFW.GLFW_KEY_G,GLFW.GLFW_KEY_C,GLFW.GLFW_KEY_B,GLFW.GLFW_KEY_K,GLFW.GLFW_KEY_J};
         for(int i=0;i<keys.length;i++) keys[i]=KeyBindingHelper.registerKeyBinding(new KeyBinding(
             "key.phongloixi."+names[i],InputUtil.Type.KEYSYM,defaults[i],"key.categories.phongloixi"));
         ClientPlayNetworking.registerGlobalReceiver(Net.Pose.ID,(pose,ctx)->{
@@ -127,6 +127,8 @@ public final class Wings implements ClientModInitializer {
             for(int i=0;i<7;i++) {
                 if ((i==2 || i==5)?keys[i].isPressed():keys[i].wasPressed()) bits|=1<<i;
             }
+            // Consume the alternate press even with boost up. Never queue a delayed jump.
+            if (keys[8].wasPressed() && (bits&BOOST)!=0) bits|=BLINK;
             if (c.player.hasAttached(Storm.TARGET)) {
                 var o=c.options;
                 bits|=axisKeys(o.forwardKey,o.backKey,FORWARD,BACK)
