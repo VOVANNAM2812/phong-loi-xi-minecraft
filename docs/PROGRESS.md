@@ -26,3 +26,6 @@ separate from completed results and preserve NOT RUN test statuses until actuall
 
 ## 13/12/2026 · G0 nghiên cứu
 git status -sb, git remote -v, git ls-remote --heads origin xác nhận main 8e416e2. git switch -c implementation/phong-loi-xi. Đọc 41 dòng metadata, mở essential, 10 ảnh chính và 3 sequence. python run/research.py và python run/lock.py (script tạm, GET mô tả trong VERSION_DECISION) lấy metadata và kiểm hash file. java -version qua Temurin 21.0.13.1 độc lập. nvidia-smi báo 4 GiB, RAM khả dụng lúc kiểm tra dưới 1 GiB. Tiếp theo build nền, chưa chạy game.
+
+## Build nền (sau 4dbef5e)
+Gradle 8.14 wrapper --gradle-version 8.14 --distribution-type all --gradle-distribution-sha256-sum lấy từ services.gradle.org. .\gradlew.bat clean build exit 0 sau 4m37, remapJar chạy, test NO-SOURCE. Loom cảnh báo package-info trùng giữa 2 module tag upstream. Chưa playtest. Tiếp theo gameplay.
