@@ -23,3 +23,19 @@ asking the owner to make design choices already delegated to the agent.
 
 Append each milestone's command, result, commit and next action below. Keep blockers
 separate from completed results and preserve NOT RUN test statuses until actually run.
+
+## 2026-12-13 — Arena independent review (branch arena/4b63b3c2-phong-loi-xi-minecraft)
+
+- Reviewed kit only: no Java/Gradle/fabric.mod.json/VERSION_DECISION/stack.lock exist yet;
+  this is not an implementation review. See docs/ARENA_REVIEW.md for the top-10 risks,
+  reference-grounded visual tuning and the proposed vertical slice.
+- Added tools/check_kit.py (stdlib-only): JSON manifests, SHA-256 + JPEG dimensions of all
+  41 frames, extraction-plan <-> frames.json cross-check, contact sheets, 27 relative
+  Markdown links. Command: `python3 tools/check_kit.py` -> 52 passed, 0 failed, exit 0.
+- Visual notes grounded in images actually opened: essential.jpg, wing-poses.jpg,
+  burst-sequence.jpg, V04_00000ms_front_hover, V04_02000ms_back_spread,
+  V04_04000ms_wing_detail, V02_07000ms_wings_ring, V02_08000ms_cyan_speed,
+  V04_19000ms_blink_ring.
+- NOT RUN unchanged: G0-G4 (no version decision, no build, no game, no shader/DH, no benchmark).
+- Next action for implementing agent: G0 version decision + config/stack.lock.json first,
+  then skeleton with client/server split, then vertical slice per ARENA_REVIEW.md section 4.
