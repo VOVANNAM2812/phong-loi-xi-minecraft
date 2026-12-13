@@ -22,6 +22,8 @@ Chạy `.\gradlew.bat -Pqa -Pfilm runClient` exit 0, tạo world thử mới, ch
 - `.\gradlew.bat -Pqa test runServer` đạt 10 unit và 2 GameTest, bao gồm lưu NBT, gói pose_v3, chặn xung trong hồi chiêu, đào đá, không tính phụ phí khi hết ngân sách hay chỉ có hố sét. `.\gradlew.bat clean build` đạt 10 unit và remapJar. `python tools/check_kit.py` đạt 52/52.
 - Chưa thử hai client, thao tác thanh trượt bằng tay, mọi địa hình chắn camera hoặc mở world thật bằng JAR qua launcher. Những phép đo cũ phía dưới thuộc 0.1.0.
 
+Đã **đóng gói** từ 82bce12 bằng `python tools/release.py`. Xác minh 89 entry, refmap hai phía, texture vortex trùng nguồn và không có các lớp QA. Đối chiếu 21 checksum giữa dist và git index. SHA-256 JAR `73a0a553e963cda52f5182d9224092498be201fd626b15640613ba89687682f5` khớp bản cài trong thư mục riêng của Legacy Launcher, chỉ có một JAR Phong Lôi Xí. Lưu 0.1.0 bên ngoài mods. Cấu hình DH ở bản cài là 256 chunk, cao hơn mức 64 của lượt thử. Chưa đo hiệu năng ở mức này.
+
 ---
 
 ## 0.1.0 · đối chiếu PR #1

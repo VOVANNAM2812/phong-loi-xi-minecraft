@@ -48,3 +48,7 @@ Hai lượt vẽ giữ vành điện nổi khi bật mây. Đã thử .\gradlew.
 ## 0.2.0 · kết quả kiểm thử
 
 .\gradlew.bat -Pqa -Pfilm runClient exit 0. Đo khoảng cách từ 4 lên 6,6 và góc dọc 70° lên 88° khi blink, 5,82 và 82,6° khi boost. Xác nhận trả về 4 và 70°, giữ mắt tại chỗ ở ngôi thứ nhất. Thấy 3 vòng cùng tồn tại. Ghép 203 ảnh bằng ffmpeg -framerate 20 -i take-%04d.png -an -c:v libx264 -threads 3 -crf 16 -pix_fmt yuv420p -movflags +faststart demo.mp4, giải mã lại đủ 203 khung. .\gradlew.bat -Pqa test runServer đạt 10 + 2. .\gradlew.bat clean build exit 0, 10 test, JAR remap 1.847.049 byte. python tools/check_kit.py đạt 52/52. Tiếp theo đóng gói, kiểm hash và cập nhật bản cài riêng.
+
+## 0.2.0 · bàn giao nguồn 82bce12
+
+git push origin implementation/phong-loi-xi thành công. python tools/release.py xác minh 89 entry, hai refmap, atlas, 10 OGG và loại lớp QA. Kiểm SHA-256 của 21 tệp dist trên đĩa và git index. JAR 73a0a553e963cda52f5182d9224092498be201fd626b15640613ba89687682f5 khớp bản cài riêng trên Legacy Launcher. Đã cất 0.1.0 trong backup-mods, giữ nguyên shader, cấu hình và save. Chưa chạy lại Legacy với JAR mới, chưa kiểm hai client và các giới hạn trong TEST_REPORT.md. Khi thử bản này qua mạng cần cập nhật cả hai phía.
